@@ -569,7 +569,7 @@
     "numero_catalogo": "CG33268",
     "ciudad": "El Cairo",
     "pais": "Egipto",
-    "en_momia": "Sí",
+    "en_momia": "No",
     "legible": "Sí",
     "tecnica": "Témpera",
     "soporte": "Lino",
@@ -585,10 +585,7 @@
     "corona": "No",
     "pendientes": "Sí",
     "collares": "No",
-    "agrupaciones": [
-      "PR01",
-      "RE01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PI0005",
@@ -613,15 +610,7 @@
     "corona": "Sí",
     "pendientes": "Sí",
     "collares": "Sí",
-    "agrupaciones": [
-      "BU03",
-      "COA",
-      "ED01",
-      "EG08",
-      "MO03",
-      "PR01",
-      "RE01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PI0006",
@@ -646,15 +635,7 @@
     "corona": "Sí",
     "pendientes": "Sí",
     "collares": "Sí",
-    "agrupaciones": [
-      "BU05",
-      "COA",
-      "ED01",
-      "EG08",
-      "MO03",
-      "PR01",
-      "RE01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PI0007",
@@ -679,10 +660,7 @@
     "corona": "No",
     "pendientes": "No",
     "collares": "Sí",
-    "agrupaciones": [
-      "PR01",
-      "RF01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PI0162",
@@ -707,13 +685,7 @@
     "corona": "Sí",
     "pendientes": "No",
     "collares": "No",
-    "agrupaciones": [
-      "ES20",
-      "MO01",
-      "MO04",
-      "MO05",
-      "PR01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PI0194",
@@ -763,11 +735,7 @@
     "corona": "Sí",
     "pendientes": "Sí",
     "collares": "Sí",
-    "agrupaciones": [
-      "MO04",
-      "MO05",
-      "RE11"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "PIV0748",
@@ -792,11 +760,7 @@
     "corona": "No",
     "pendientes": "No",
     "collares": "No",
-    "agrupaciones": [
-      "MO01",
-      "PR01",
-      "RE01"
-    ]
+    "agrupaciones": []
   },
   {
     "id": "Rad001",

@@ -27,7 +27,7 @@ Hay dataciones que sitúan los primeros retratos en el inicio de esta dinastía,
 | NERÓN    | 54 - 68 |
 
 **DINASTÍA FLAVIA = 69 - 96** 
-Se citan a menudo en este período, con respecto al peinado femenino, a Julia Sabina, hija de Tito, y a Domitia Longina, esposa de Domiciano, que revolucionaron los estilos existentes hasta el momento.
+Se citan a menudo en este período, con respecto al peinado femenino, a Julia Flavia "Titi", hija de Tito, y a Domitia Longina, esposa de Domiciano, que revolucionaron los estilos existentes hasta el momento.
 
 | Emperador | Años |
 | --------- | :---------------: |

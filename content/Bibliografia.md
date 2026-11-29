@@ -127,6 +127,8 @@ Christie’s New York. (2006). *A Painted Wood Mummy Portrait of a Woman*. ^ffc7
 
 Cleland, L., Davies, G., & LLewellyn-Jones, L. (2007). *Greek and Roman Dress from A to Z*. Routledge. ^d8fabf
 
+Conesa Navarro, P. D. (2021). Estudio de un denario de Fulvia Plautilla dedicado a Venus Victrix conservado en el Museo Arqueológico Municipal de Lorca. *Alberca*, *19*, 43-56. ^033169
+
 Corcoran, L. H. (1995). Evidence for the Survival of Pharaonic Religion in Roman Egypt: The Portrait Mummy. En *Aufstieg und Niedergang der romischen Welt (ANRW)* (Vols. 18-5, pp. 3316-3332). De Gruyter. ^dae8cc
 
 Corcoran, L. H. (1995). *Portrait Mummies from Roman Egypt (I-IV Centuries A.D.): With a Catalog of Portrait Mummies in Egyptian Museums*. The Oriental Institute of the University of Chicago. ^96ab81
