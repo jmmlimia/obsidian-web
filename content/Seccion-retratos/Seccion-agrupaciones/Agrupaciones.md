@@ -152,10 +152,10 @@ Aquí tienen desglosadas y actualizadas todas las agrupaciones posibles.
 |    PE09     | Pelo suelto con raya al centro                                                                |
 |    PE10     | Pelo liso sin trato aparente                                                                  |
 |    PE20     | _acus crinalis_                                                                               |
-|    PEE01    | Peinado con "mechón de juventud"                                                              |
-|   PEE01a    | Peinado con "mechón de juventud" en el lado derecho de la cabeza                              |
-|   PEE01b    | Peinado con "mechón de juventud" en el lado izquierdo de la cabeza                            |
-|   PEE01c    | Peinado con "mechón de juventud" en ambos lados de la cabeza                                  |
+|    PEE01    | Peinado con mechón juvenil                                                                    |
+|   PEE01a    | Peinado con mechón juvenil en el lado derecho de la cabeza                                    |
+|   PEE01b    | Peinado con mechón juvenil en el lado izquierdo de la cabeza                                  |
+|   PEE01c    | Peinado con mechón juvenil en ambos lados de la cabeza                                        |
 |   PEFA01    | Peinado modelo de melón                                                                       |
 |   PEFA02    | Peinado modelo Livilla                                                                        |
 |   PEFA07a   | Peinado modelo diosa liso                                                                     |

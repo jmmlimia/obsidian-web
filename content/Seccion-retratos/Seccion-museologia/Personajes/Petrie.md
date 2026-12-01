@@ -15,7 +15,7 @@ Es importante destacar que el arqueólogo documentó su trabajo con varios tipos
 
 **Relacionado con los (10) retratos:**
 
-[[Pad009]] | [[Pad010]] | [[Pad011]] | [[Pad012]] | [[Pad013]] | [[Pad014]] | [[Pad016]] | [[Pad017]] | [[PI0162]] | [[PI0194]]
+[[Pad009]] | [[Pad010]] | [[Pad011]] | [[Pad012]] | [[Pad013]] | [[Pad014]] | [[Pad016]] | [[Pad017]] | [[PI0007]] | [[PI0162]] | [[PI0194]]
 
 **Bibliografía**
 

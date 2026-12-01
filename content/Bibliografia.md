@@ -221,6 +221,8 @@ Gliozzo, E., & Ionescu, C. (2022). Pigments ─ Lead-based whites, reds, yellows
 
 Gliozzo, E., Pizzo, A., & La Russa, M. F. (2021). Mortars, plasters and pigments—Research questions and sampling criteria. *Archaeological and Anthropological Sciences*, *13*(11), 1-30. ^51e9b7
 
+Goette, H. R. (1989). Römische Kinderbildnisse mit Jugend-Locken. *Sonderdruck aus den Mitteilungen des Deutschen Archäologischen Instituts Athenische Abteilung*, *104*, 203-217 y lám. 35-38. ^166887
+
 González Gil, E., & Gonzálvez, L. M. (2003). La «Dama de Kemet»: Conservar el cuerpo para la eternidad. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 63-68). Fundació Arqueològica Clos.
 
 Graf, T. (1889). *Catalogue of Theodor Graf’s gallery of antique portraits from the Hellenistic times*. Otto v. Holten.
