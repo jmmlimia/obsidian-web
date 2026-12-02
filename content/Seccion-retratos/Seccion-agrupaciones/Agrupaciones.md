@@ -152,10 +152,6 @@ Aquí tienen desglosadas y actualizadas todas las agrupaciones posibles.
 |    PE09     | Pelo suelto con raya al centro                                                                |
 |    PE10     | Pelo liso sin trato aparente                                                                  |
 |    PE20     | _acus crinalis_                                                                               |
-|    PEE01    | Peinado con mechón juvenil                                                                    |
-|   PEE01a    | Peinado con mechón juvenil en el lado derecho de la cabeza                                    |
-|   PEE01b    | Peinado con mechón juvenil en el lado izquierdo de la cabeza                                  |
-|   PEE01c    | Peinado con mechón juvenil en ambos lados de la cabeza                                        |
 |   PEFA01    | Peinado modelo de melón                                                                       |
 |   PEFA02    | Peinado modelo Livilla                                                                        |
 |   PEFA07a   | Peinado modelo diosa liso                                                                     |
@@ -164,7 +160,7 @@ Aquí tienen desglosadas y actualizadas todas las agrupaciones posibles.
 |   PEFB02a   | Peinado modelo _toupet_                                                                       |
 |   PEFB03a   | Peinado modelo Tréveris                                                                       |
 |    PEM05    | peinado modelo Serapis                                                                        |
-|    PEM20    | Peinado modelo rizado sin paralelos                                                           |
+|   PEMA02    | Peinado con mechón juvenil                                                                    |
 |             |                                                                                               |
 | **AGPN**    | **AGRUPACIÓN PENDIENTES**                                                                     |
 |    PN01     | Pendientes tipo globular                                                                      |

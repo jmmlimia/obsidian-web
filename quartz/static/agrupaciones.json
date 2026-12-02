@@ -540,22 +540,6 @@
         "descripcion": "acus crinalis"
       },
       {
-        "codigo": "PEE01",
-        "descripcion": "Peinado con mechón juvenil"
-      },
-      {
-        "codigo": "PEE01a",
-        "descripcion": "Peinado con mechón juvenil en el lado derecho de la cabeza"
-      },
-      {
-        "codigo": "PEE01b",
-        "descripcion": "Peinado con mechón juvenil en el lado izquierdo de la cabeza"
-      },
-      {
-        "codigo": "PEE01c",
-        "descripcion": "Peinado con mechón juvenil en ambos lados de la cabeza"
-      },
-      {
         "codigo": "PEFA01",
         "descripcion": "Peinado modelo de melón"
       },
@@ -588,8 +572,8 @@
         "descripcion": "peinado modelo Serapis"
       },
       {
-        "codigo": "PEM20",
-        "descripcion": "Peinado modelo rizado sin paralelos"
+        "codigo": "PEMA02",
+        "descripcion": "Peinado con mechón juvenil"
       }
     ]
   },

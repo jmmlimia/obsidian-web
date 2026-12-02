@@ -221,6 +221,8 @@ Gliozzo, E., & Ionescu, C. (2022). Pigments ─ Lead-based whites, reds, yellows
 
 Gliozzo, E., Pizzo, A., & La Russa, M. F. (2021). Mortars, plasters and pigments—Research questions and sampling criteria. *Archaeological and Anthropological Sciences*, *13*(11), 1-30. ^51e9b7
 
+Goette, H. R. (1989). Beobachtungen zu römischen Kinderportraits. *Archäologischer Anzeiger*, 453-471. ^d09409
+
 Goette, H. R. (1989). Römische Kinderbildnisse mit Jugend-Locken. *Sonderdruck aus den Mitteilungen des Deutschen Archäologischen Instituts Athenische Abteilung*, *104*, 203-217 y lám. 35-38. ^166887
 
 González Gil, E., & Gonzálvez, L. M. (2003). La «Dama de Kemet»: Conservar el cuerpo para la eternidad. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 63-68). Fundació Arqueològica Clos.
@@ -380,6 +382,8 @@ Reinach, T. (1919). Un Code Fiscal de L’Égypte Romaine: Le Gnomon de L’Idio
 Riggs, C. (2005). *The Beautiful Burial in Roman Egypt: Art, Identity, and Funerary Religion*. Oxford University Press. ^c4243f
 
 Roberts, P. C. (2007). An Archaeological Context for British Discoveries of Mummy Portraits in the Fayum. En J. Picton, S. Quirke, & P. C. Roberts (Eds.), *Living Images: Egyptian Funerary Portraits in the Petrie Museum* (pp. 13-72). University College London. ^112858
+
+Roberts, P. C., & Quirke, S. (2007). Extracts from the Petrie Journals. En J. Picton, S. Quirke, & P. C. Roberts (Eds.), *Living Images: Egyptian Funerary Portraits in the Petrie Museum* (pp. 83-104). University College London. ^837457
 
 Rodler-Rørbo, A., Baragona, A. J., Verbeemen, E. J., Sørensen, L. V., Çakmakoğlu, B., Helvaci, C., Bolea-Fernandez, E., Rua-Ibarz, A., Vanhaecke, F., Becker, H., Artioli, G., Zabrana, L., Debaille, V., Mattielli, N., Goderis, S., & Claeys, P. (2025). Cinnabar for Roman Ephesus: Material quality, processing and provenance. *Journal of Archaeological Science*, *173*, 1-16. ^eea99f
 
