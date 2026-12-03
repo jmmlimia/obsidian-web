@@ -383,6 +383,8 @@ Riggs, C. (2005). *The Beautiful Burial in Roman Egypt: Art, Identity, and Funer
 
 Roberts, P. C. (2007). An Archaeological Context for British Discoveries of Mummy Portraits in the Fayum. En J. Picton, S. Quirke, & P. C. Roberts (Eds.), *Living Images: Egyptian Funerary Portraits in the Petrie Museum* (pp. 13-72). University College London. ^112858
 
+Roberts, P. C. (2008). *Mummy Portraits from Roman Egypt*. The British Museum Press. ^f8bd58
+
 Roberts, P. C., & Quirke, S. (2007). Extracts from the Petrie Journals. En J. Picton, S. Quirke, & P. C. Roberts (Eds.), *Living Images: Egyptian Funerary Portraits in the Petrie Museum* (pp. 83-104). University College London. ^837457
 
 Rodler-Rørbo, A., Baragona, A. J., Verbeemen, E. J., Sørensen, L. V., Çakmakoğlu, B., Helvaci, C., Bolea-Fernandez, E., Rua-Ibarz, A., Vanhaecke, F., Becker, H., Artioli, G., Zabrana, L., Debaille, V., Mattielli, N., Goderis, S., & Claeys, P. (2025). Cinnabar for Roman Ephesus: Material quality, processing and provenance. *Journal of Archaeological Science*, *173*, 1-16. ^eea99f

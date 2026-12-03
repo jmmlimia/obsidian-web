@@ -5,8 +5,25 @@ title: PI0007 - Museología
 
 Contenido en edición, no disponible en este momento.
 
+%%
+# Museología
+
+### Historia 
 Actualmente se encuentra en [British Museum](https://www.britishmuseum.org/) (Londres, Reino Unido), cat. = EA21809.</p>
 
-Excavado en Hawara por [[Petrie|sir William Matthew Flinders Petrie]] en 1888 (numeración de Petrie = FF) (Roberts, 2007, p. 63; Picton *et al.*, 2007, p. 298). 
+Excavado en Hawara por [[Petrie|sir William Matthew Flinders Petrie]] el 07 de marzo de 1888. Expuesto en el Egyptian Hall, Picadilly (Londres), en junio-julio de 1888 (Quirke, 2007, p. 107; Roberts & Quirke, 2007, p. 94; Smith, 1889, p. 42). 
 
-Expuesto en el Egyptian Hall, Picadilly (Londres), en junio-julio de 1888 (Smith, 1889, p. 42). Donado por Henry Martyn Kennard en 1888, con número de acceso al museo 1888.0806.7 (MR).
+Donado por [[Kennard|Henry Martyn Kennard]] en 1888.
+
+### Comentarios museológicos 
+I) El British Museum .
+
+II) Numeración de Petrie = FF (Picton *et al.*, 2007, p. 298; Roberts, 2007, p. 63). El arqueólogo inglés numeró una gran parte de los retratos que iba encontrando en sus excavaciones de Hawara. En la temporada 1887-1889 los identificó con letras, comenzando por la A mayúscula y sin seguir un orden muy claro. A los hallados en la temporada 1910-1911 simplemente les fue asignando números. Aún quedan 14 retratos sin identificar en la documentación.
+
+La donación al Museo por parte de Kennard se registró con el número de acceso 1888.0806.7 (MR).
+
+### Fotografías 
+<u>Reproducidas</u> = Propiedad de [British Museum](https://www.britishmuseum.org/) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA 4.0.
+
+<u>Recientes de calidad</u> =  Roberts, 2008, pp. 14-15.
+%%

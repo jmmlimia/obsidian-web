@@ -13,9 +13,9 @@ Petrie trabajó para el EEF de 1884 a 1886 y, de nuevo, desde 1896 a 1905. Entre
 
 Es importante destacar que el arqueólogo documentó su trabajo con varios tipos de registros: cuadernos de notas, listas de distribución de los objetos encontrados, tarjetas de tumbas individuales, cartas escritas desde Egipto a su familia o colegas, y un breve pero muy útil diario. Todos ellos vitales en las actuales investigaciones científicas y a nuestros propósitos.
 
-**Relacionado con los (10) retratos:**
+**Relacionado con los (13) retratos:**
 
-[[Pad009]] | [[Pad010]] | [[Pad011]] | [[Pad012]] | [[Pad013]] | [[Pad014]] | [[Pad016]] | [[Pad017]] | [[PI0007]] | [[PI0162]] | [[PI0194]]
+[[Pad009]] | [[Pad010]] | [[Pad011]] | [[Pad012]] | [[Pad013]] | [[Pad014]] | [[Pad016]] | [[Pad017]] | [[Pad021]] | [[PI0007]] | [[PI0162]] | [[PI0194]] | [[PIII0584]]
 
 **Bibliografía**
 

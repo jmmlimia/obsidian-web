@@ -5,7 +5,6 @@ title: Pad021 - Museología
 
 Contenido en edición, no disponible en este momento.
 
-%%
 # Museología
 
 ### Historia
@@ -19,5 +18,4 @@ I) El Petrie Museum of Egyptian Archaeology tiene un interés muy especial para 
 ### Fotografías
 <u>Reproducidas</u> = Propiedad del [Petrie Museum of Egyptian Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA.
 
-<u>Recientes de calidad</u> = Adams & Walker, 2007, p. 229; Picton *et al.*, 2007, p. 303 (pequeña imagen sobre fondo blanco donde se aprecian prefectamente las roturas).
-%%
+<u>Recientes de calidad</u> = Adams & Walker, 2007, p. 229; Picton *et al.*, 2007, p. 303 (pequeña imagen sobre fondo blanco donde se aprecian perfectamente las roturas).
