@@ -457,7 +457,7 @@ Tassie, G. J. (2009). The hairstyles represented on the Salakhana Stelae. En T. 
 
 The J. Paul Getty Museum. (2002). *Handbook of the Antiquities Collection*. J. Paul Getty Trust.
 
-The National Gallery. (s. f.). *Search the Archive Catalogue*. The National Gallery Library and Archive. Recuperado 2 de noviembre de 2026, de [e/e](https://www.nationalgallery.org.uk/research/research-centre/archive/search) ^c6b2cd
+The National Gallery. (s. f.). *Search the Archive Catalogue*. The National Gallery Library and Archive. ^c6b2cd
 
 The New York Historical. (2011, septiembre 19). Egypt on Broadway. *From the Stacks*. ^8950d6
 

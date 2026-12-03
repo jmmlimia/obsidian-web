@@ -3,9 +3,6 @@ title: Pad011 — Museología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Museología
 
 ### Historia
@@ -22,4 +19,3 @@ II) Numeración de Petrie = 49, anotado a lápiz en el reverso (Picton *et al.*,
 <u>Reproducidas</u> = Propiedad de [Petrie Museum of Egyptian Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA.
 
 <u>Recientes de calidad</u> =  Adams & Walker, 2007, p. 183.
-%%

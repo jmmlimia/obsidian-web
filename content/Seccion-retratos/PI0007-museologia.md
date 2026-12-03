@@ -3,9 +3,6 @@ title: PI0007 - Museología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Museología
 
 ### Historia 
@@ -26,4 +23,3 @@ La donación al Museo por parte de Kennard se registró con el número de acceso
 <u>Reproducidas</u> = Propiedad de [British Museum](https://www.britishmuseum.org/) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA 4.0.
 
 <u>Recientes de calidad</u> =  Roberts, 2008, pp. 14-15.
-%%

@@ -3,9 +3,6 @@ title: Pad010 — Museología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Museología
 
 ### Historia
@@ -35,4 +32,3 @@ II) Numeración de Petrie = UU (Picton *et al.*, 2007, p. 299; Roberts, 2007, p.
 <u>Reproducidas</u> = Propiedad del [Petrie Museum of Egyptian Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA.
 
 <u>Recientes de calidad</u> =  Trope, 2005, p. 101; Adams & Walker, 2007, p. 257.
-%%

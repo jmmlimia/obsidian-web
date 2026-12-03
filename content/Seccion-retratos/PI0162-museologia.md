@@ -3,9 +3,6 @@ title: PI0162 — Museología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Museología
 
 ### Historia 
@@ -28,4 +25,3 @@ La donación al Museo por parte de Kennard se registró con el número de acceso
 <u>Parlasca</u> = Parlasca, 1969, lám. 39, núm. 1 (b/n).
 
 <u>Recientes de calidad</u> = Roberts, 2008, pp. 38 y 41.
-%%
