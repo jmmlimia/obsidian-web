@@ -8,7 +8,7 @@ title: PI0001 — Complementos
 Viste [[chitón]] blanco, con escote tipo barco. Lo adorna unos *[[clavi]]* de color violeta, muy aclarado el de su hombro derecho, el izquierdo bastante más oscurecido.
 
 ### Peinado
-[[modf-livilla|Modelo Livilla]]
+[[modf-melon|Modelo Melonfrisur ─ Livilla]]
 
 Cabello negro, con algunas manchas grises en la zona más iluminada, corto, suavemente ondulado. Una crencha central divide el pelo en dos partes que caen en ondas paralelas hacia las sienes, dejando libres las orejas. La parte frontal se estiliza con una fila de elegantes y sutiles caracoles. En este caso, el tratamiento pictórico demuestra delicadeza e interés por el peinado.
 

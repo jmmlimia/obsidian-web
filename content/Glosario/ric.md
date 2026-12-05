@@ -29,4 +29,4 @@ Los volúmenes y tomos son:
 
 Se ha convertido en una cita bibliográfica imprescindible para cualquier estudio numismático del Imperio romano, que debe incluir las correspondientes referencias, construidas en general con el acrónimo, seguido de volumen/tomo y número de la pieza. Así, por ejemplo, la primera moneda del catálogo se denomina RIC I/1a (un Quinario de Augusto acuñado en Emerita; la letra indica una variante). 
 
-En la actualidad existen otros catálogos y repositorios web a este respecto, más completos, más accesibles y que recogen la literatura previa, pero la referencia RIC sigue siendo irreemplazable.
+En la actualidad existen otros catálogos y repositorios web a este respecto, más completos, más accesibles y que recogen la literatura previa. Consúltese la web [Roman Provincial Coinage online](https://rpc.ashmus.ox.ac.uk/), pero la referencia RIC sigue siendo irreemplazable.

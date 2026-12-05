@@ -29,6 +29,8 @@ Allen, R. (2012). *Three portions of mummy portraits from the Fayoum Egypt: Add.
 
 Alpass, P. (2010). The Basileion of Isis and the religious art of nabataean Petra. _Syria_, _87_, 93-113.
 
+Ambrogi, A. (2009). Due ritratti femminili murati nel chiostro della basilica di San Paolo Fuori le Mura. *Archeologia Classica*, *60*, 397-419. ^e1bbfa
+
 Appenzeller, O., Stevens, J. M., Kruszynski, R., & Walker, S. E. C. (s. f.). Neurology in ancient faces. *Journal of Neurology Neurosurgery & Psychiatry*, *70*, 524-529. ^8a07ea
 
 <span id="aravantinos2010"></span>Aravantinos, V. (2010). *Τhe Archaeological Museum of Thebes*. John S. Latsis Public Benefit Foundation.
@@ -111,13 +113,13 @@ Cardon, D., Granger-Taylor, H., & Nowik, W. (2011). What did the look like? Frag
 
 Cardon, D., Nowik, W., Granger-Taylor, H., Marcinowska, R., Kusyk, K., & Trojanowicz, M. (2011). Who could wear true purple in Roman Egypt? Technical and social considerations on some new identifications of purple from marine molluscs in archaeological textiles. En C. Alfaro Giner, J.-P. Brun, P. Borgard, & R. Pierobon Benoit (Eds.), *Textiles y tintes en la ciudad antigua* (pp. 197-214). Universidad de Valencia.
 
-Carreras, O. (2015). La mirada incandescente. *Tendencias del mercado del arte*, _84_, 40-42. ^9c56bd
+Carreras, O. (2015). La mirada incandescente. *Tendencias del mercado del arte*, *84*, 40-42. ^9c56bd
 
 Cartwright, C. R. (1997). Egyptian Mummy Portraits: Examining the Woodworkers’ Craft. En M. L. Bierbrier (Ed.), *Portraits and masks: Burial customs in Roman Egypt* (pp. 106-111). The British Museum Press. ^b8de80
 
 Cerrato Moreno, E. J. (2021). *Estudio arqueométrico de la pintura mural romana en Córdoba* [Tesis doctoral, Universidad de Córdoba]. Helvia: Repositorio Institucional de la Universidad de Córdoba. ^a29d3a
 
-Christie’s Corporate Entities. (2026). _About Christie’s_ [Web corporativa]. Christie’s. ^aba2de
+Christie’s Corporate Entities. (2026). *About Christie’s* [Web corporativa]. Christie’s. ^aba2de
 
 Christie’s London. (1997). *A Romano-Egyptian painted wooden «Fayum portrait» of a young boy*. 
 
@@ -207,6 +209,8 @@ Forbes-Robertson, J. (1889). Graeco-Roman Portraiture in Egypt. A Recovered Port
 
 Fournier, F., Viguerie, L. de, Balme, S., Janot, J.-M., Walter, P., & Jaber, M. (2016). Physico-chemical characterization of lake pigments based on montmorillonite and carminic acid. *Applied Clay Science*, *130*, 12-17. ^c13a99
 
+Gagetti, E. (2014). Trasparente belleza, oscure identità. Un ritratto rilavorato di dama in cristallo di roca. *Antichità Altoadriatiche*, *78*, 367-386. ^7d63b2
+
 Gardiner, A. (1957). *Egyptian grammar: Being an introduction to the study of hieroglyphs* (3a ed., rev.). Oxford University Press. (Obra original publicada en 1927) ^5c7237
 
 García Valdés, M. (1998). Traducción y notas. En *Plantas y remedios naturales (De Materia Medica). Libros IV-V*. Gredos.
@@ -268,6 +272,8 @@ Königliche Museen zu Berlin. (1899). *Ausführliches Verzeichnis de ägyptische
 Kroustallis, S. K. (2008). *Diccionario de Materias y Técnicas (I. Materias)*. Ministerio de Cultura. ^e92539
 
 Kroustallis, S. K. (2015). *Diccionario de Materias y Técnicas (II. Técnicas)*. Ministerio de Cultura.
+
+Lenaghan, J., & Lenaghan, P. (2020). A Rediscovered Statue of a Julio-Claudian Princess in the Hispanic Society of America. *Madrider Mitteilungen*, *61*, 29-67. ^a17055
 
 Letellier-Willemin, F. (2020). Tackling the technical history of the textiles of El-Deir, Kharga Oasis, the Western Desert of Egypt. En M. Mossakowska-Gaubert (Ed.), *Egyptian textiles and their production: ‘Word’ and ‘object’* (pp. 37-48). Zea E-Books. ^36f959
 
@@ -342,6 +348,8 @@ Parlasca, K. (1980). *Repertorio d’Arte dell’Egitto Greco-Romano. Serie B: I
 Parlasca, K. (1999). Introducción y notas. En K. Parlasca, J.-É. Berger, & R. Pintaudi (Eds.), *El Fayum*. Franco Maria Ricci. ^5bb448
 
 Parlasca, K., & Frenz, H. G. (2003). *Repertorio d’Arte dell’Egitto Greco-Romano. Serie B: IV* (IV). L’Erma di Bretschneider. ^caca01
+
+Peck, W. H. (1967). *Mummy Portraits from Roman Egypt*. The Detroit Institute of Arts. ^f41919
 
 Petrie, W. M. F. (1911). *Roman Portraits and Memphis (IV)*. British School of Archaeology in Egypt.
 
@@ -419,6 +427,8 @@ Sotheby’s New York. (2005). *An Encaustic Mummy Portrait of a Woman, Roman Per
 
 Sotheby’s New York. (2010). *An Egyptian Encaustic on Wood Mummy Portrait of a Man, Roman Period, 2nd Quarter of the 3rd century A.D.* 
 
+Sotheby’s New York. (2026). *Mummy Portrait of a Man, Roman Egypt, Flavian Period, circa late 1st century A.D*. ^002dcb
+
 Speidel, M. A. (2013). Idios Logos, Gnomon of the. En R. S. Bagnall, K. Brodersen, C. B. Champion, A. Erskine, & S. R. Huebner (Eds.), *The Encyclopedia of Ancient History*. Wiley-Blackwell. ^0e52a4
 
 Stevens’s Auction Rooms, Ltd. (1931). *Catalogue of Sale by Auction at Above Rooms on Tuesday, Jannuary 13th, 1931*.
@@ -486,6 +496,8 @@ Vitr. = Vitruvio. (2001). _Los Diez Libros de Archîtectura de M. Vitruvio Poli�
 Walker, S. E. C. (1997a). Ancient Faces: An exhibition of Mummy Portraiture at the British Museum. *Egyptian Archaeology*, *10*, 19-23.
 
 Walker, S. E. C. (1997b). Mummy portraits in their Roman Context. En M. L. Bierbrier (Ed.), *Portraits and masks: Burial customs in Roman Egypt* (pp. 1-6). The British Museum Press.
+
+Walker, S. E. C. (Ed.). (2000). *Ancient Faces: Mummy Portraits from Roman Egypt*. The Metropolitan Museum of Art. ^cafbee
 
 Weisbrode, K. (2016). Roosevelt’s Man in Europe. *The Journal of the Gilded Age and Progressive Era*, *15*(1), 45-59.
 

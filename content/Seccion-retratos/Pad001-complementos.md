@@ -11,7 +11,7 @@ Según Christie's 2006, viste un [[chiton|chitón]] blanco azulado con *[[clav
 Christie's 2006, observa parecidos en la vestimenta con el [[PI0013]], que nosotros no apreciamos en ningún caso.
 
 ### Peinado 
-[[modf-melon|Modelo Melonfrisur]]
+[[modf-melon|Modelo Melonfrisur ─ Mesalina]]
 
 El largo cabello negro tiene tres características destacables: está peinado con las conocidas bandas tipo melón marcadas con claridad; se enriquece con pequeños rizos acaracolados orlando la frente; y, por detrás, lo que pueden ser dos pesadas trenzas cayendo a lo largo de su cuello. Como hemos explicado en la ficha de «retratística», el pintor se ha tomado la licencia de tapar la oreja izquierda que, dado el giro de la cabeza, sería la más visible, y dejar destapada la derecha, que apenas se ve.
 
