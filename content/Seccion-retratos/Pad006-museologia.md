@@ -29,4 +29,4 @@ Desde aquella inauguración, el MFAH se ha convertido en un espacio que refleja 
 En la actualidad, el museo cuenta con tres edificios destinados a la exhibición de arte: el Caroline Wiess Law Building (renombrado en 1998), el Audrey Jones Beck Building (inaugurado en 2000, donde se encuentra nuestro retrato) y el Nancy and Rich Kinder Building (inaugurado en 2020). Además, en 2025 se adquirieron terrenos adyacentes con vistas a futuras ampliaciones.
 
 ### Fotografías 
-<u>Reproducidas</u> = Propiedad del [The Museum of Fine Arts](https://www.mfah.org/) de Houston (TX). [[Permisos-de-fotografias|Permisos de fotografías]], Public Domain.
+<u>Reproducidas</u> = Propiedad de [The Museum of Fine Arts](https://www.mfah.org/) de Houston (TX). [[Permisos-de-fotografias|Permisos de fotografías]], Public Domain.

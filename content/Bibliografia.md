@@ -101,6 +101,8 @@ Bricault, L. (2016). Les prêtres isiaques du monde romain. En V. Gasparini & R.
 
 Brøns, C., & Sargent, M. L. (2018). Pigments and Dyes: The use of colourants for the depiction of garments on Egyptian mummy portraits in the Ny Carlsberg Glyptotek. En M. S. Busana, M. Gleba, F. Meo, & A. R. Tricomi (Eds.), *Textiles and Dyes in the Mediterranean Economy and Society* (pp. 481-490 + lám. XIII-XIV). Libros Pórtico. ^e570ad
 
+Brooklyn museum. (1941). *Pagan and Christian Egypt*. Brooklyn Museum. ^d701a5
+
 Bruyère, B. (1953). *Rapport sur les fouilles de Deir El Médineh (Années 1948 à 1951)*. Institut Français d’Archéologie Orientale.
 
 Buikstra, J. E., & Ubelaker, D. H. (Eds.). (1994). *Standards for data collection from human skeletal remains*. Arkansas Archeological Survey. ^d30026
@@ -409,6 +411,8 @@ Schweitzer, A. (1998). L’évolution stylistique et iconographique des parures 
 
 Scott, P. (1997). A Portrait Mummy in Blackburn. En M. L. Bierbrier (Ed.), *Portraits and Masks: Burial Customs in Roman Egypt* (pp. 55-58 y lám. 6, núm. 1 y 2). The British Museum Press. ^8227ff
 
+Seipel, W. (Ed.). (1998). _Bilder aus dem Wüstensand: Mumienportraits aus dem Ágyptischen Museum Kairo_. Skira. ^e75ec5
+
 Shugar, A. N., & Mass, J. L. (2012). Introduction. En A. N. Shugar & J. L. Mass (Eds.), *Handheld XRF for Art and Archaeology* (pp. 17-36). Leuven University Press. ^4f6cc3
 
 Smith, C. (1889). The pictures. En W. M. F. Petrie, *Hawara, Biahmu, and Arsinoe* (pp. 37-46). Field & Tuer. ^420cc5
@@ -473,6 +477,8 @@ The New York Historical. (2011, septiembre 19). Egypt on Broadway. *From the Sta
 
 The Packard Humanities Institute. (2023). *Fayoum 1:59*. Searchable Greek Inscriptions. ^b7a83c
 
+The Silber Art Gallery. (2021). *Rediscovering Goucher’s Lost Museum*. Goucher College. ^3bbb67
+
 Thphr. *Lap.* = Teofrasto. (1956). *Theophrastus. On Stones* (E. R. Caley & J. F. C. Richards, Eds.). The Ohio State University. (Obra original publicada en siglo IV aC)
 
 Trope, B. T. (with Quirke, S., & Lacovara, P.). (2005). *Excavating Egypt: Great discoveries from the Petrie Museum of Egyptian Archaeology, University College, London*. Michael C. Carlos Museum, Emory University. ^846b11
@@ -488,6 +494,8 @@ Veiga, P. (2012). Studying Mummies and Human Remains: Some Current Developments 
 Verde, M., De Bonis, A., Di Benedetto, C., Di Martire, D., Fiore, E., Izzo, F., Picone, R., Repola, L., Romano, L., & Morra, V. (2026). Arianna’s Palette: A Diagnostic Study of the Painting Walls of the Domus of Arianna in Pompeii. *Archaeometry*, *68*(2), 261-273.
 
 Verein zur Förderung der Ägyptischen Museums Berlin e.V. (s. f.). *Otto Rubensohn in Ägypten—Vergessene Grabungen: Funde und Archivalien aus den Grabungen der Königlichen Museen zu Berlin (1901-1907/08)*. 
+
+Vermeule, C. C. (1964). Greek and Roman Portraits in North American Collections Open to the Public. *Proceedings of the American Philosophical Society*, *108*(2), 99-134. ^ab8347
 
 Virchow, R. (Ed.). (1892). Hr. H. Brugsch berichtet über seine neuesten Untersuchungen in Uterägypten und dem Fayum, insbesondere über das Labyrinth, den Möris-See und Porträt-Bilder aus Gräbern. En *Verhandlungen der Berliner Gesellschaft für Anthropologie, Ethnologie und Urgeschichte* (pp. 416-418). Asher. ^e04c3e
 

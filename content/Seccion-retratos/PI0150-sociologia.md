@@ -2,5 +2,5 @@
 title: PI0150 - Sociología
 ---
 
-# Sociología
 
+Contenido en edición, no disponible en este momento.

@@ -8,8 +8,7 @@ title: Pad001 - Museología
 ### Historia
 Actualmente se encuentra en una colección privada. 
 
-Vendido por la Galería [[Christies|Christie's]], Nueva York, el 07DIC2006 (venta 1734, lote 35), en 262.400 USD.
-En la información de dicha venta, solo aparece que estaba en posesión de [[Cambelong|Thierry Cambelong]], Suiza, en la década de 1970.
+La biografía del retrato solo recoge que, en la década de 1970, estaba en posesión de [[Cambelong|Thierry Cambelong]], Suiza. Vendido por [[Christies|Christie's]], Nueva York, el 07DIC2006 (venta 1734, lote 35), en 262.400 USD.
 
 ### Conservación 
 I) En su actual [[Estado-de-conservacion|estado de conservación]], el conjunto del retrato se nos presenta como muy bueno (+ 2).
@@ -23,6 +22,6 @@ IV) En general, tal como podemos verla hoy, la situación de la obra no impide s
 V) No tenemos referencias a ningún procedimiento de restauración o conservación.
 
 ### Fotografías 
-<u>Reproducidas</u> = Permiso Public Domain [[Permisos-de-fotografias|Permisos de fotografías]]. 
+<u>Reproducidas</u> = Permiso Public Domain. [[Permisos-de-fotografias|Permisos de fotografías]]. 
 
 <u>Recientes de calidad</u> = Christie's 2006.

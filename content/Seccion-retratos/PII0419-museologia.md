@@ -8,7 +8,7 @@ title: PII0419 — Museología
 ### Historia
 Actualmente se encuentra en [Musée du Louvre](https://www.louvre.fr) (París, Francia), cat. = AF 6440.
 
-Excavado en Antinoópolis por [[Gayet|Albert Gayet]] la temporada de 1901, y enviada inmediatamente al [[Guimet|Musée Guimet]]. Transferido al Louvre en 1953.
+Excavado en Antinoópolis por [[Gayet|Albert Gayet]] la temporada de 1901, y enviado inmediatamente al [[Guimet|Musée Guimet]]. Transferido al Louvre en 1953.
 
 ### Comentarios museológicos
 I) Se consulte la lista que se consulte, el Louvre aparece siempre entre los museos más importante del mundo, sino el primero. También en el tema que nos interesa aquí, París ocupa una posición de privilegio, junto a Berlín, Londres y El Cairo, siendo la que conserva los mejores sudarios de lino.

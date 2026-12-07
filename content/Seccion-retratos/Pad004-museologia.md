@@ -14,4 +14,4 @@ I) El Museo de Kom Aushim se encuentra a la entrada de la ciudad grecorromana de
 Consta de dos plantas y alberga colecciones que abarcan desde la época prehistórica hasta la grecorromana, además de una colección de las épocas copta e islámica. Entre las piezas más destacadas se encuentran dos retratos de el-Fayum (este y el [[PIV0748]]).
 
 ### Fotografías 
-<u>Reproducidas</u> = Internet.
+<u>Reproducidas</u> = Permiso Public Domain. [[Permisos-de-fotografias|Permisos de fotografías]].

@@ -16,6 +16,6 @@ I) El Petrie Museum of Egyptian Archaeology tiene un interés muy especial para 
 II) Numeración de Petrie = 7, anotado a lápiz en el reverso, junto con el comentario: «sin cabeza» (Picton *et al.*, 2007, p. 301; Roberts, 2007, p. 68). El arqueólogo inglés numeró una gran parte de los retratos que iba encontrando en sus excavaciones de Hawara. En la temporada 1887-1889 los identificó con letras, comenzando por la A mayúscula y sin seguir un orden muy claro. A los hallados en la temporada 1910-1911 simplemente les fue asignando números. Aún quedan 14 retratos sin identificar en la documentación.
 
 ### Fotografías
-<u>Reproducidas</u> = Propiedad del [Petrie Museum of Egyptian Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA.
+<u>Reproducidas</u> = Propiedad de [Petrie Museum of Egyptian Archaeology](https://www.ucl.ac.uk/culture/petrie-museum) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA.
 
 <u>Recientes de calidad</u> =  Adams & Walker, 2007, p. 227.

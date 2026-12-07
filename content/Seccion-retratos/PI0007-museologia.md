@@ -22,4 +22,6 @@ La donación al Museo por parte de Kennard se registró con el número de acceso
 ### Fotografías 
 <u>Reproducidas</u> = Propiedad de [British Museum](https://www.britishmuseum.org/) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA 4.0.
 
+<u>Parlasca</u> = Parlasca, 1969, lám. 2, núm. 3 (b/n).
+
 <u>Recientes de calidad</u> =  Roberts, 2008, pp. 14-15.
