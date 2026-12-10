@@ -11,8 +11,11 @@ Actualmente se encuentra en [Manchester Museum, The University of Manchester](h
 Previamente estuvo expuesto en la Whitworth Art Gallery (núm. cat. 2579)
 
 ### Comentarios museológicos
-I) Breve historia del museo. Incluir referencia a la Whitworth Art Gallery, en este enlace:
-[History of Whitworth Park and Gallery | Friends of Whitworth Park](https://friendsofwhitworthpark.org.uk/introduction/history/) 
+I)  Comienza exponiendo su propia web que «El Museo de Mánchester tiene la misión de convertirse en el museo más inclusivo, imaginativo y acogedor que jamás hayas visitado». Y es cierto que hay más museos que forman parte de una Universidad, los hay que tienen una gran diversidad de colecciones y, por supuesto, que aplican soluciones actuales e imaginativas a la interacción pública; pero no es menos cierto que el Museo de Manchester parece tener un plus en cada una de estas variables. 
+
+Sus orígenes se remontan a las colecciones de la Sociedad de Historia Natural de Manchester y la Sociedad Geológica de Manchester que, en 1868, fueron trasladadas al Owens College, precursor de la Universidad. En 1888, el museo abrió sus puertas en Oxford Road, dentro de un edificio diseñado por Alfred Waterhouse. En ese hermoso contenedor, que se acerca a los 140 años de antigüedad, se albergan colecciones de arqueología (que incluye un apartado especial para Egipto y Sudán), tiro con arco, botánica, ciencias de la tierra, herpetología, culturas vivas, numismática y zoología.
+
+La Universidad de Manchester posee una amplia colección de retratos de el-Fayum, y es pionera en el desarrollo de proyectos para el estudio científico de momias egipcias.
 
 II) Ha participado en las siguientes exposiciones: 
 | Fechas                 | Exposición                                 | Lugar |

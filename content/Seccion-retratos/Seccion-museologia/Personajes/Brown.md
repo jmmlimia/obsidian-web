@@ -3,7 +3,7 @@ title: Alice Pratt Brown
 ---
 
 
-Siloam Spring, Benton County, Arkansas (AR), EE. UU., 04MAR1902 – Houston, Texas (TX), EE. UU., 12ABR1984 
+Siloam Spring, Benton County, Arkansas (AR), EE. UU., 04MAR1902 ─ Houston, Texas (TX), EE. UU., 12ABR1984 
 
 Se graduó en la Southwestern University con una licenciatura en Bellas Artes en 1925 y a finales de ese mismo año se casó con George Brown. En 1926 se trasladaron a Houston, donde se convirtieron en parte de la élite social de la ciudad. Se involucró en el Museo de Bellas Artes de Houston (MFAH) en la década de 1950 y, a partir de 1955, fue miembro de su consejo de administración durante veintisiete años. En 1951, los hermanos Brown establecieron la Fundación Brown, con ellos y sus esposas como fideicomisarios. Con el objetivo de apoyar la educación y las artes en Texas, la fundación se centró principalmente en tres instituciones: Southwestern University, Rice University y el MFAH. En 1962, los hermanos entregaron sus acciones de Brown & Root a la fundación, y George Brown, como director de la fundación, orquestó la venta de Brown & Root a Halliburton por $ 33,5 millones; todos los ingresos se destinaron a la fundación. 
 

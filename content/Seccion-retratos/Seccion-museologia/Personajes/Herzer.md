@@ -3,7 +3,7 @@ title: Heinz (Heinrich) Herzer
 ---
 
 
-Berlín, Alemania, 06MAR1934 - Múnich, Alemania, 24JUL2006
+Berlín, Alemania, 06MAR1934 ─ Múnich, Alemania, 24JUL2006
 
 Anticuario muniqués especializado en arte egipcio antiguo y grecorromano desde la década de 1960 en adelante.
 

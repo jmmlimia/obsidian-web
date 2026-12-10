@@ -3,7 +3,7 @@ title: Pierre Bergé & associés
 ---
 
 
-París, Francia, 2002 – en activo
+París, Francia, 2002 ─ en activo
 
 Empresa de subastas radicada en París, Avenue Kléber 21. 
 

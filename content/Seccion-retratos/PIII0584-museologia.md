@@ -16,7 +16,9 @@ El archivo NG7/105/3 (20, julio, 1888), de la National Gallery (The National Ga
 Transferido desde la National Gallery.
 
 ### Comentarios museológicos 
-I) El British Museum .
+I) «El Museo Británico fue fundado en 1753 y abrió sus puertas en 1759. Fue el primer museo nacional que abarcó todos los campos del conocimiento humano, abierto a visitantes de todo el mundo». Estas son las primeras palabras con las que el propio museo comienza [el relato de su historia](https://www.britishmuseum.org/about-us/british-museum-story).
+
+La colección de antigüedades egipcias tiene uno de sus primeros y más valiosos objetos en la piedra Rosetta, confiscada a los franceses a principios del siglo XIX. Pero la verdadera colección va asociada desde los años 1820 al nombre de [[Salt|Henry Salt]], y en lo referente a retratos de el-Fayum, con casi cuarenta ejemplares sobre tabla y lino, al de [[Petrie|Flinders Petrie]].
 
 II) Numeración de Petrie = YY (Picton *et al.*, 2007, p. 299; Roberts, 2007, p. 65). El arqueólogo inglés numeró una gran parte de los retratos que iba encontrando en sus excavaciones de Hawara. En la temporada 1887-1889 los identificó con letras, comenzando por la A mayúscula y sin seguir un orden muy claro. A los hallados en la temporada 1910-1911 simplemente les fue asignando números. Aún quedan 14 retratos sin identificar en la documentación.
 

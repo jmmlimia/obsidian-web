@@ -3,7 +3,7 @@ title: H. J. W. I. Buers
 ---
 
 
-? - ? 
+? ─ ? 
 
 Coleccionista privado en Eindhoven (Países Bajos). Ningún otro dato conocido.
 

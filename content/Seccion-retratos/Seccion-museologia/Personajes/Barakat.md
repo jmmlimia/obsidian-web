@@ -3,7 +3,7 @@ title: Fayez Barakat
 ---
 
 
-Hebrón, Líbano, 1949 - en activo 
+Hebrón, Líbano, 1949 ─ en activo 
 
 Puede consultarse su página web: https://fayezbarakat.art/ 
 

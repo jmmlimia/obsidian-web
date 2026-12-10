@@ -83,7 +83,9 @@ Bierbrier, M. L. (1997). Fayum Cemeteries and their Portraits. En M. L. Bierbrie
 
 Bierbrier, M. L., Cartwright, C. R., Filer, J., Humphrey, S., Middleton, A., & Walker, S. E. C. (1997). New Light on Ancient Faces. *British Museum Magazine*, *27*, 36-39.
 
-Bonnassie, P. (1983). _Vocabulario básico de la historia medieval_. Crítica. ^596238
+Biro, Y. (2015). African arts between curios, antiquities, and avant-  garde at the Maison Brummer, Paris (1908-1914). *Journal of Art Historiography*, *12*, YB1. ^ad60d3
+
+Bonnassie, P. (1983). *Vocabulario básico de la historia medieval*. Crítica. ^596238
 
 Borg, B. E. (1998). *«Der zierlichste Anblick der Welt»: Agyptische Porträtmumien*. Philipp von Zabern.  ^4bead9
 
@@ -99,11 +101,17 @@ Bresciani, E. (1983). Giuseppe Acerbi e il ritratto di Dioskorous. En N. Bonacas
 
 Bricault, L. (2016). Les prêtres isiaques du monde romain. En V. Gasparini & R. Veymiers (Eds.), *Individuals and Materials in the Greco-Roman Cults of Isis: Agents, Images, and Practices* (pp. 155-197). Brill.
 
+British Museum. (s. f.). *Henry Salt*. ^ba71e5
+
 Brøns, C., & Sargent, M. L. (2018). Pigments and Dyes: The use of colourants for the depiction of garments on Egyptian mummy portraits in the Ny Carlsberg Glyptotek. En M. S. Busana, M. Gleba, F. Meo, & A. R. Tricomi (Eds.), *Textiles and Dyes in the Mediterranean Economy and Society* (pp. 481-490 + lám. XIII-XIV). Libros Pórtico. ^e570ad
 
 Brooklyn museum. (1941). *Pagan and Christian Egypt*. Brooklyn Museum. ^d701a5
 
 Bruyère, B. (1953). *Rapport sur les fouilles de Deir El Médineh (Années 1948 à 1951)*. Institut Français d’Archéologie Orientale.
+
+Budrovich, N. (2026). Dealer Biographies. En J. Barr, N. Budrovich, & D. Saunders (Eds.), _Provenance Research for  Mediterranean Antiquities_ (pp. 199-219). J. Paul Getty Trust. ^689b7e
+
+Buffalo AKG Art Museum. (2019). *Colonel Charles Clifton*. ^597fdb
 
 Buikstra, J. E., & Ubelaker, D. H. (Eds.). (1994). *Standards for data collection from human skeletal remains*. Arkansas Archeological Survey. ^d30026
 
@@ -261,6 +269,8 @@ Higginbotham, J. (s. f.). *Portrait of a youth wearing a gilded wreath*. Bowdoi
 
 Hjalgrim, H., Lynnerup, N., Liversage, M., & Rosenklint, A. (1995). Stereolithography: Potential Applications in Anthropological  Studies. *American Journal of Physical Anthropology*, *97*, 329-333. ^bcd8b9
 
+Hollevoet-Force, C. (2018). *Brummer Galleries*. The Modern Art Index Project. ^812ebb
+
 Hom. *Il.* = Homero. (1996). *Ilíada* (E. Crespor Güemes, Ed.). Gredos. (Obra original publicada en ca. 700 aC) ^303a44
 
 <span id="drouot2020"></span>*Hôtel Drouot*. (2020, mayo 6). Wikipedia. https://es.wikipedia.org/wiki/H%C3%B4tel_Drouot 
@@ -341,6 +351,8 @@ Ortiz García, J., & Gill, A.-K. (2018). Newly identified fragments of a Roman p
 
 Ortiz y Sanz, J. (2001). Traducción y comentarios. En *Marco Vitruvio Polión: Los Diez Libros de Arquitectura*. Akal. (Obra original publicada en 1787)
 
+Palumbo, J. (2026, enero 31). _El retrato de una momia de 2.000 años parece estar muy adelantado a su época_. CÑÑ Cultura. ^5c23af
+
 Parlasca, K. (1969). *Repertorio d’Arte dell’Egitto Greco-Romano. Serie B: I* (IV). Banco di Sicilia, Fondazione Mormino. ^c142b3
 
 Parlasca, K. (1977). *Repertorio d’Arte dell’Egitto Greco-Romano. Serie B: II* (IV). L’Erma di Bretschneider. ^90951d
@@ -391,6 +403,8 @@ Reinach, T. (1919). Un Code Fiscal de L’Égypte Romaine: Le Gnomon de L’Idio
 
 Riggs, C. (2005). *The Beautiful Burial in Roman Egypt: Art, Identity, and Funerary Religion*. Oxford University Press. ^c4243f
 
+Ritchie, A. C. (Ed.). (1949). *Catalogue of the paintings and sculpture in the permanent collection*. The Buffalo Fine Arts Academy. ^4428e9
+
 Roberts, P. C. (2007). An Archaeological Context for British Discoveries of Mummy Portraits in the Fayum. En J. Picton, S. Quirke, & P. C. Roberts (Eds.), *Living Images: Egyptian Funerary Portraits in the Petrie Museum* (pp. 13-72). University College London. ^112858
 
 Roberts, P. C. (2008). *Mummy Portraits from Roman Egypt*. The British Museum Press. ^f8bd58
@@ -419,6 +433,8 @@ Smith, C. (1889). The pictures. En W. M. F. Petrie, *Hawara, Biahmu, and Arsinoe
 
 Smithsonian Institution. (1958). *Report on the National Gallery of Art for the Year Ended June 30, 1957* (pp. 172-184).
 
+Sachs, Paul Joseph. (s. f.). En L. Sorensen (Ed.), *Dictionary of Art Historians*. ^f3970d
+
 Sotheby’s New York. (2005). *A Tempera Mummy Portrait of a Girl , Roman Period, circa mid 4th Century A.D.* 
 
 Sotheby’s New York. (2005). *An Encaustic Mummy Portrait of a Girl , Roman Period, probably Flavian, circa late 1st Century A.D.* 
@@ -428,6 +444,8 @@ Sotheby’s New York. (2005). *An Encaustic Mummy Portrait of a Man, Roman Perio
 Sotheby’s New York. (2005). *An Encaustic Mummy Portrait of a Woman, Roman Period, circa 2nd half of the 2nd Century A.D.* 
 
 Sotheby’s New York. (2005). *An Encaustic Mummy Portrait of a Woman, Roman Period, Circa A.D 100-120*.
+
+Sotheby’s New York. (2007). *An Encaustic Mummy Portrait of a Man, Antonine , circa A.D. 138-192*. ^82a509
 
 Sotheby’s New York. (2010). *An Egyptian Encaustic on Wood Mummy Portrait of a Man, Roman Period, 2nd Quarter of the 3rd century A.D.* 
 
@@ -469,7 +487,11 @@ Tallet, G. (2016). Mourir en isiaque? Réflexions sur les portraits de momie de 
 
 Tassie, G. J. (2009). The hairstyles represented on the Salakhana Stelae. En T. DuQuesne (Ed.), *The Salakhana Trove: Votive Stelae and Other Objects from Asyut* (pp. 459-536). Darengo Publications. ^93c92d
 
+The Brummer Gallery. (1993). *N4175: Life-size portrait of a bearded man, from Fayum and framed under glass*. ^904046
+
 The J. Paul Getty Museum. (2002). *Handbook of the Antiquities Collection*. J. Paul Getty Trust.
+
+The Metropolitan Museum of Art. (2025). *The Brummer Gallery Records*. Cloister Archives Collection. ^1ed09f
 
 The National Gallery. (s. f.). *Search the Archive Catalogue*. The National Gallery Library and Archive. ^c6b2cd
 
@@ -484,6 +506,8 @@ Thphr. *Lap.* = Teofrasto. (1956). *Theophrastus. On Stones* (E. R. Caley & J. F
 Trope, B. T. (with Quirke, S., & Lacovara, P.). (2005). *Excavating Egypt: Great discoveries from the Petrie Museum of Egyptian Archaeology, University College, London*. Michael C. Carlos Museum, Emory University. ^846b11
 
 Tuffreau-Libre, M. (1999). Les pots à couleur de Pompéi: Premiers résultats. *Rivista di Studi Pompeiani*, *10*, 63-70. ^eb8497
+
+Vandenbeusch, M., & Taylor, J. H. (2024). Henry Salt’s First Collection of Egyptian Antiquities and the British Museum. _British Museum Studies in Ancient Egypt and Sudan_, _27_, 82-185. ^b20635
 
 Varone, A., & Béarat, H. (1997). Pittori Romani al lavoro. Materiali, strumenti, techniche: Evidenze archeologiche e dati analitici di un recente scavo pompeiano lungo via dell’Abbondanza (Reg. IX. Ins. 12). En H. Béarat, M. E. Fuchs, M. Maggetti, & D. Paunier (Eds.), *Roman Wall Painting: Materials, Techniques, Analysis and Conservation* (pp. 199-214). University of Fribourg. ^b572f9
 

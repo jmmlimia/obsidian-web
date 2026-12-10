@@ -3,7 +3,7 @@ title: British School of Archaeology in Egypt (BSAE)
 ---
 
 
-1905 – 1954
+1905 ─ 1954
 
 Nuevos desacuerdos financieros y personales de [[Petrie|sir William Matthew Flinders Petrie]] con el [[EEF]] en 1905 le llevaron a crear la BSAE como entidad independiente, administrada por él mismo y su esposa Hilda. 
 

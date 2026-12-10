@@ -5,7 +5,7 @@ title: Chitón
 
 Del griego Χιτων = chitón. 
 
-«Túnica pegada al cuerpo que usaban los antiguos griegos» (DLE: *s.v.* 'quitón', incluida por primera vez en la ed. 23ª, 2014).
+«Túnica pegada al cuerpo que usaban los antiguos griegos» [DLE](https://dle.rae.es): *s.v.* 'quitón', incluida por primera vez en la ed. 23ª, 2014).
 
 Aquí utilizaremos la transcripción de la palabra griega (Chitón), que el propio DLE apunta y que es de uso generalizado en la bibliografía especializada.
 

@@ -3,7 +3,7 @@ title: Erik Edzard Floris Folkard von Scherling
 ---
 
 
-Rotterdam, Países Bajos, 20MAY1907 - Leiden, Países Bajos, 16JUL1956 
+Rotterdam, Países Bajos, 20MAY1907 ─ Leiden, Países Bajos, 16JUL1956 
 
 Hijo del cónsul sueco en Rotterdam, donde nació aunque su nacionalidad era sueca. Judío y homosexual, a los 20 años tuvo que huir de su propio país debido a las persecuciones, trasladándose a Leiden. Allí inició una impresionante carrera como comerciante, coleccionista y editor de documentos antiguos, haciéndose mundialmente famoso por su trabajo sobre papiros, que hoy se encuentran repartidos por todo el mundo. Publicó una revista especializada *Rotulus*, que se ha convertido en un producto bibliófilo de primer orden.
 
