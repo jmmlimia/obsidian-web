@@ -11,7 +11,7 @@ Actualmente se encuentra en The Egyptian Museum (El Cairo, Egipto), cat. = CG332
 Excavado en Hawara por [[Petrie|sir William Matthew Flinders Petrie]] el 07 de marzo de 1888. (Quirke, 2007, p. 107; Roberts & Quirke, 2007, p. 94).
 
 ### Comentarios museológicos 
-I) El estudio de cualquier antigüedad egipcia topa con dos grandes inconvenientes: la enorme dificultad para acceder a la información (acrecentada hasta el infinito si es a través de internet); y la gran remodelación que en los últimos años está aconteciendo con la apertura de nuevos museos y la reubicación de colecciones.
+I) El estudio en su propio país de cualquier antigüedad egipcia topa con dos grandes inconvenientes: la enorme dificultad para acceder a la información (acrecentada hasta el infinito si es a través de internet); y la gran remodelación que en los últimos años está aconteciendo con la apertura de nuevos museos y la reubicación de colecciones.
 
 En esta situación, suponemos que los retratos de el-Fayum que posee la capital egipcia, seguirán manteniéndose en el Egyptian Museum, antiguo Boulak. Una instalación que no solo está anticuada, sino que atenta contra lo que la comunidad internacional entiende hoy que es un museo, manteniendo una estructura de gabinete de curiosidades del siglo XVIII. Así se encontraban los retratos de el-Fayum la última vez que pudimos verlos en directo: apilados unos, inaccesibles a la vista otros, sin iluminación, en espacios sucios y muebles decrépitos.
 
@@ -24,4 +24,4 @@ II) Numeración de Petrie = EE (Picton *et al.*, 2007, p. 298; Roberts, 2007, p.
 
 <u>Parlasca</u> = Parlasca, 1969, lám. 1, núm. 2 (b/n).
 
-<u>Recientes de calidad</u> = Cardon *et al.*, 2011, lám. 16c; Doxiadis 2000: 53, núm. 36; Seipel, Ed., 1998, p. 95, núm. 17; Mohammed & Ibrahim, 2016.
+<u>Recientes de calidad</u> = Cardon *et al.*, 2011, lám. 16c; Doxiadis 2000: 53, núm. 36; Seipel, Ed., 1998, p. 95; Mohammed & Ibrahim, 2016.

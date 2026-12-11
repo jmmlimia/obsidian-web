@@ -46,9 +46,9 @@ Aquí tienen desglosadas y actualizadas todas las agrupaciones posibles.
 |             |                                                                                               |
 | **AGCR**    | **AGRUPACIÓN CORONAS**                                                                        |
 |    CR00     | Corona indeterminada                                                                          |
-|    CR01     | Corona de pan de oro formando rombos y ángulo agudo en el centro                              |
-|    CR02     | Corona de pan de oro formando rombos adaptada al contorno de la cabeza                        |
-|    CR03     | Corona de hojas de vid o hiedra                                                               |
+|    CR01     | Corona geométrica de pan de oro con ángulo agudo central                                      |
+|    CR02     | Corona geométrica de pan de oro adaptada al contorno                                          |
+|    CR03     | Corona vegetal (hojas de vid o hiedra)                                                        |
 |    CR10     | Pasador central, perpendicular a la frente                                                    |
 |    CR20     | Adorno central estrellado                                                                     |
 |             |                                                                                               |

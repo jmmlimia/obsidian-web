@@ -5,7 +5,7 @@ title: Johannes Behrens
 
 ? ─ ?
 
-Posible oficial de la marina alemana que quizás nunca haya existido o, al menos, jamás haya sido coleccionista.
+Posible oficial de la marina mercante alemana relacionado con varios asuntos judicializados por falsificación de procedencias de piezas ilegalmente comercializadas. En realidad, es probable que nunca haya existido.
 
 **Relacionado con el (1) retrato:**
 
@@ -13,4 +13,6 @@ Posible oficial de la marina alemana que quizás nunca haya existido o, al menos
 
 **Bibliografía**
 
-[[Bibliografia#^bb5ccc|Noce, 2022]] 
+[[Bibliografia#^bb5ccc|Noce, 2022]]
+
+[[Bibliografia#^3794f4|Sabar, 2026]]

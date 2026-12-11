@@ -131,7 +131,7 @@ Cerrato Moreno, E. J. (2021). *Estudio arqueométrico de la pintura mural romana
 
 Christie’s Corporate Entities. (2026). *About Christie’s* [Web corporativa]. Christie’s. ^aba2de
 
-Christie’s London. (1997). *A Romano-Egyptian painted wooden «Fayum portrait» of a young boy*. 
+Christie’s London. (1997). *A Romano-Egyptian painted wooden «Fayum portrait» of a young boy*. ^b758a1 
 
 Christie’s London. (2015). *An Egyptian painted wood mummy portrait of a man*. ^528392
 
@@ -203,6 +203,8 @@ Eladany, A. H. (2011). *A study of a selected group of third intermediate period
 
 Erman, A. (1893). Porträt von einer Mumie aus Hawara in den Königlichen Museen zu Berlin. *Antiker Denkmäler*, *2*(2), 1-3 y lám. 13. ^14294e
 
+Escalas i Llimona, F. (2003). Un estudio multidisciplinar de la «Dama de Kemet». En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 69-86). Fundació Arqueològica Clos. ^164886
+
 *Etim.* = San Isidoro de Sevilla. (2004). _Etimologías_. Biblioteca de Autores Cristianos. (Obra original publicada en ca. 630)
 
 Eudel, P. (1882). *L'Hotel Drouot et la curiosité en 1881*. G.Charpentier. ^fabf6e
@@ -220,6 +222,8 @@ Forbes-Robertson, J. (1889). Graeco-Roman Portraiture in Egypt. A Recovered Port
 Fournier, F., Viguerie, L. de, Balme, S., Janot, J.-M., Walter, P., & Jaber, M. (2016). Physico-chemical characterization of lake pigments based on montmorillonite and carminic acid. *Applied Clay Science*, *130*, 12-17. ^c13a99
 
 Gagetti, E. (2014). Trasparente belleza, oscure identità. Un ritratto rilavorato di dama in cristallo di roca. *Antichità Altoadriatiche*, *78*, 367-386. ^7d63b2
+
+Gamarra, A., & García, M. J. (2003). Restauración de la «Dama de Kemet»: El retorno a la vida por la conservación del cuerpo. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 87-95). Fundació Arqueològica Clos. ^a8aa88
 
 Gardiner, A. (1957). *Egyptian grammar: Being an introduction to the study of hieroglyphs* (3a ed., rev.). Oxford University Press. (Obra original publicada en 1927) ^5c7237
 
@@ -239,7 +243,7 @@ Goette, H. R. (1989). Beobachtungen zu römischen Kinderportraits. *Archäologis
 
 Goette, H. R. (1989). Römische Kinderbildnisse mit Jugend-Locken. *Sonderdruck aus den Mitteilungen des Deutschen Archäologischen Instituts Athenische Abteilung*, *104*, 203-217 y lám. 35-38. ^166887
 
-González Gil, E., & Gonzálvez, L. M. (2003). La «Dama de Kemet»: Conservar el cuerpo para la eternidad. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 63-68). Fundació Arqueològica Clos.
+González Gil, E., & Gonzálvez, L. M. (2003). La «Dama de Kemet»: Conservar el cuerpo para la eternidad. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 63-68). Fundació Arqueològica Clos. ^5887ba
 
 Graf, T. (1889). *Catalogue of Theodor Graf’s gallery of antique portraits from the Hellenistic times*. Otto v. Holten.
 
@@ -296,6 +300,8 @@ Liddell, H. G., Scott, R., & Jones, H. S. (1940). *A Greek-English Lexicon*. Cla
 Liv. = Tito Livio. (1993). *Historia De Roma Desde Su Fundación: Libros XXXI-XXXV* (J. A. Villar Vidal, Ed.). Gredos. (Obra original publicada en ca. 15 aC) ^b80834
 
 Livius Drusus. (2016). Restituted Egyptian mummy portraits for sale. *The History Blog*. ^3ee430
+
+Llinares García, M. (2012). _Los lenguajes del silencio: Arqueologías de la religión_. Akal. ^a172d9
 
 Lynnerup, N. (2007). Mummies. *American Journal of Physical Anthropology*, *134*(S45), 162-190. ^7ef89c
 
@@ -418,6 +424,8 @@ Rodríguez Salvador, J. J. (2012). Xerorradiografía. *Imagen Diagnóstica*, *3*
 Rondot, V. (2015). Graeco-Roman Fayum pantheons as documented by 2nd century painted wooden panels. En *Von cler Pharaanenzeit his zur Spatantike: Kulturelle Vielfalt im Fayum* (pp. 145-162). Harrassowitz Verlag. ^b8ab98
 
 Rothe, A. (1982). Conservation Report on the Mummy Portrait of Isidora. *The J. Paul Getty Museum Journal*, *10*, 195-196. ^9be0f3
+
+Sabar, A. (2026). The Mystery of the Golden Coffin. *The Atlantic*. ^3794f4
 
 Sattar, S. (2024). Lake Pigments and Thin-Layer Chromatography of Natural Dyes: Paired Experiments for Nonmajors. *Journal of Chemical Education*, *101*(11), 4983-4988. ^c4d7a2
 
