@@ -13,9 +13,11 @@ I) El Museu Egipci de Barcelona reúne dos características destacables: es el �
 
 Posee dos piezas de nuestro interés, ambas de reciente adquisición. Ninguna de ellas aparece en el *Repertorio* de Parlasca situadas en Barcelona: una dice encontrarse en el mercado anticuario de Londres y la otra desaparecida (*vid. infra*).
 
-II) La ficha de venta de Christie's, que hemos consultado en su página web, no ofrece información alguna sobre la biografía del retrato, lo cual es descorazonador. 
+II) La ficha de venta de Christie's, que hemos consultado en su página web, no ofrece información alguna sobre la biografía del retrato, lo cual es descorazonador. En primer lugar, porque es necesaria esa biografía para establecer un control básico de autenticidad y de legalidad; en segundo lugar, porque dicha orfandad se une a la falta de contexto arqueológico que acusan esas obras, limitando enormemente nuestras posibilidades de interpretación.
 
 ### Fotografías 
 <u>Reproducidas</u> = Propiedad de [Museu Egipci](https://www.museuegipci.com/es) de Barcelona. (AR = Autorización Requerida).
 
 <u>Parlasca</u> = Parlasca & Frenz, 2003, lám. L, núm. 4 (col.).
+
+<u>Recientes de calidad</u> = Christie's Londres, 1997.

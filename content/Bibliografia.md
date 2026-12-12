@@ -215,6 +215,8 @@ Filer, J. M. (1998). Revealing the face of Artemidorus. *Minerva*, *9*(4), 21-24
 
 Filer, J. (2012). Artemidorus: An ancient murder mystery? *Joyce Filler Egiptologist*. ^26d311
 
+Finestre sull’Arte. (2022). _The Kunsthistorisches Museum: History and masterpieces of Vienna’s most famous museum_. Quaderni di Viaggio. ^1af6a2
+
 Fiorelli, G. (1873). *Gli scavi di Pompei dal 1861 al 1872*. Tipografia Italiana nel liceo V. Emanuele. ^cbb682
 
 Forbes-Robertson, J. (1889). Graeco-Roman Portraiture in Egypt. A Recovered Portraiture in the History of Painting. *The Magazine of Art*, 177-180. ^7ee6d6
@@ -358,6 +360,8 @@ Ortiz García, J., & Gill, A.-K. (2018). Newly identified fragments of a Roman p
 Ortiz y Sanz, J. (2001). Traducción y comentarios. En *Marco Vitruvio Polión: Los Diez Libros de Arquitectura*. Akal. (Obra original publicada en 1787)
 
 Palumbo, J. (2026, enero 31). _El retrato de una momia de 2.000 años parece estar muy adelantado a su época_. CÑÑ Cultura. ^5c23af
+
+Parlasca, K. (1963). A Painted Egyptian Mummy Shroud of the Roman Period. *Archaeology*, *16*(4), 264-268. ^35bf91
 
 Parlasca, K. (1969). *Repertorio d’Arte dell’Egitto Greco-Romano. Serie B: I* (IV). Banco di Sicilia, Fondazione Mormino. ^c142b3
 
