@@ -275,6 +275,8 @@ Higginbotham, J. (s. f.). *Portrait of a youth wearing a gilded wreath*. Bowdoi
 
 Hjalgrim, H., Lynnerup, N., Liversage, M., & Rosenklint, A. (1995). Stereolithography: Potential Applications in Anthropological  Studies. *American Journal of Physical Anthropology*, *97*, 329-333. ^bcd8b9
 
+Hoffmann, H. (1970). *Ten Centuries that shaped the West: Greek and Roman art in Texas collections*. Institute for the Arts, Rice University. ^612c78
+
 Hollevoet-Force, C. (2018). *Brummer Galleries*. The Modern Art Index Project. ^812ebb
 
 Hom. *Il.* = Homero. (1996). *Ilíada* (E. Crespor Güemes, Ed.). Gredos. (Obra original publicada en ca. 700 aC) ^303a44

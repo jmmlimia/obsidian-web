@@ -53,8 +53,8 @@ const retratos = []
 for (const archivo of buscarArchivos(carpetaContenido)) {
   const nombre = path.basename(archivo, ".md")
 
-  // Reconocer las fichas Pad, PIV y Rad.
-  if (!/^(Pad|PI+V?|Rad)\d+$/i.test(nombre)) continue
+  // Reconocer exclusivamente las fichas de retratos de el-Fayum.
+  if (!/^P[a-z]*\d+$/i.test(nombre)) continue
 
   const contenido = fs.readFileSync(archivo, "utf8")
   const coincidencia = contenido.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/)

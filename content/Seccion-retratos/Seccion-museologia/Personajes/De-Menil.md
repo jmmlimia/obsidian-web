@@ -17,6 +17,6 @@ Interesados fundamentalmente por el arte europeo moderno y, después, por los mo
 
 A principio de los años 70 decidieron construir un museo para instalar su colección, pero la muerte casi consecutiva de John y del arquitecto designado, Louis Kahn paralizó el proyecto que, por fin, tomó cuerpo con la inauguración en 1987 de The Menil Collection diseñado por Renzo Piano.
 
-**Relacionados con los (2) retratos:** 
+**Relacionados con los (3) retratos:** 
 
-[[PII0362]] | [[PIII0589]] 
+[[PII0362]] | [[PII0461]] | [[PIII0589]] 
