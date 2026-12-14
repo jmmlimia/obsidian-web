@@ -219,6 +219,8 @@ Finestre sull’Arte. (2022). _The Kunsthistorisches Museum: History and masterp
 
 Fiorelli, G. (1873). *Gli scavi di Pompei dal 1861 al 1872*. Tipografia Italiana nel liceo V. Emanuele. ^cbb682
 
+Fischer, T. (1935). *Grosse Auktion in Zürich*. Galerie Fischer. ^8519c4
+
 Forbes-Robertson, J. (1889). Graeco-Roman Portraiture in Egypt. A Recovered Portraiture in the History of Painting. *The Magazine of Art*, 177-180. ^7ee6d6
 
 Fournier, F., Viguerie, L. de, Balme, S., Janot, J.-M., Walter, P., & Jaber, M. (2016). Physico-chemical characterization of lake pigments based on montmorillonite and carminic acid. *Applied Clay Science*, *130*, 12-17. ^c13a99
