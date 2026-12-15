@@ -15,7 +15,7 @@ Antes de la compra reseñada de The Brummer Gallery, el retrato aparece en los f
 ### Fotografías 
 <u>Reproducidas</u> = Permiso Public Domain. [[Permisos-de-fotografias|Permisos de fotografías]].
 
-<u>Parlasca</u> = Parlasca, 1977, lám. 87, núm. 1 (b/n); Parlasca & Frenz 2003, lám. X (col.).
+<u>Parlasca</u> = Parlasca, 1977, lám. 87, núm. 1 (b/n); Parlasca & Frenz 2003, lám. X (color).
 
 <u>Antiguas</u> = The Brummer Gallery, 1993; Ritchie, Ed., 1949, p. 111.
 

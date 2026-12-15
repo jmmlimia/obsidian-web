@@ -13,7 +13,7 @@ Mantuvo extensos registros y un inventario con estrictos números de catálogo q
 
 **Relacionado con el (1) retrato:**
 
-[[PIII0591]] 
+
 
 **Bibliografía**
 

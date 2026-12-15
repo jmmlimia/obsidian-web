@@ -215,6 +215,8 @@ Filer, J. M. (1998). Revealing the face of Artemidorus. *Minerva*, *9*(4), 21-24
 
 Filer, J. (2012). Artemidorus: An ancient murder mystery? *Joyce Filler Egiptologist*. ^26d311
 
+Finch, J. (2016). *The Art Criticism of David Sylvester* [Tesis doctoral]. University of Kent. ^4f20d5
+
 Finestre sull’Arte. (2022). _The Kunsthistorisches Museum: History and masterpieces of Vienna’s most famous museum_. Quaderni di Viaggio. ^1af6a2
 
 Fiorelli, G. (1873). *Gli scavi di Pompei dal 1861 al 1872*. Tipografia Italiana nel liceo V. Emanuele. ^cbb682
@@ -284,6 +286,8 @@ Hollevoet-Force, C. (2018). *Brummer Galleries*. The Modern Art Index Project. ^
 Hom. *Il.* = Homero. (1996). *Ilíada* (E. Crespor Güemes, Ed.). Gredos. (Obra original publicada en ca. 700 aC) ^303a44
 
 <span id="drouot2020"></span>*Hôtel Drouot*. (2020, mayo 6). Wikipedia. https://es.wikipedia.org/wiki/H%C3%B4tel_Drouot 
+
+Jobey, L. (2001, junio 20). David Sylverter. *Guardian*. ^0b77ec 
 
 Jørgensen, M. (2001). *Catalogue Egypt III*. Ny Carlsberg Glyptotek.
 

@@ -18,6 +18,6 @@ II) La ficha de venta de Christie's, que hemos consultado en su página web, no 
 ### Fotografías 
 <u>Reproducidas</u> = Propiedad de [Museu Egipci](https://www.museuegipci.com/es) de Barcelona. (AR = Autorización Requerida).
 
-<u>Parlasca</u> = Parlasca & Frenz, 2003, lám. L, núm. 4 (col.).
+<u>Parlasca</u> = Parlasca & Frenz, 2003, lám. L, núm. 4 (color).
 
 <u>Recientes de calidad</u> = Christie's Londres, 1997.

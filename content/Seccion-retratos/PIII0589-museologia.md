@@ -21,5 +21,5 @@ II) Ha participado en las siguientes exposiciones:
 ### Fotografías 
 <u>Reproducidas</u> = Propiedad de [The Menil Collection](https://www.menil.org/) de Houston. [[Permisos-de-fotografias|Permisos de fotografías]], public domain.
 
-<u>Parlasca</u> = Parlasca, 1977, lám. D (col.).
+<u>Parlasca</u> = Parlasca, 1977, lám. D (color).
 

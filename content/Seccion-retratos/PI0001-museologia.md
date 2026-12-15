@@ -34,6 +34,6 @@ III) Existe una divergencia en las fuentes primarias sobre el momento en que el 
 
 <u>Parlasca</u> = Parlasca, 1969, lám. 1, núm. 1 (b/n).
 
-<u>Antiguas</u> = Erman, 1893, lám. 13 (litografía col. del Sr. Neeser, posiblemente la primera imagen publicada del retrato); Berger, 1904: p. 207, fig. 42 (dibujo; en p. 208, fig. 42a, presenta un intento de réplica con la técnica del original); Pijoán, 1965, p. 560, fig. 808 (b/n, posiblemente la primera publicación en castellano con fotografías de retratos de el-Fayum).
+<u>Antiguas</u> = Erman, 1893, lám. 13 (litografía color del Sr. Neeser, posiblemente la primera imagen publicada del retrato); Berger, 1904: p. 207, fig. 42 (dibujo; en p. 208, fig. 42a, presenta un intento de réplica con la técnica del original); Pijoán, 1965, p. 560, fig. 808 (b/n, posiblemente la primera publicación en castellano con fotografías de retratos de el-Fayum).
 
 <u>Recientes de calidad</u> = Parlasca, 1999, p. 63; Doxiadis, 2000, p. 65, núm. 51.
