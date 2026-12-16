@@ -295,6 +295,8 @@ Jørgensen, M. (2001). *Catalogue Egypt III*. Ny Carlsberg Glyptotek.
 
 Kirby, D. P., Svoboda, M., Mazurek, J., Spaabæk, L. R., & Southon, J. (2023). Characterization of an unusual coating on funerary portraits from Roman Egypt circa 100-300AD. *Heritage Science*, *11*(1).
 
+Koller Auktionen. (2026). _About Us—Koller Auntions_ [Web corporativa]. Koller. ^6fabf4
+
 Koller Auktionen. (2026). *Mummy Portrait of a Girl*. ^36dc60
 
 Königliche Museen zu Berlin. (1899). *Ausführliches Verzeichnis de ägyptischen Altertümer und Gipsabgüsse* (2a ed. rev.). W. Spemann. ^e92581

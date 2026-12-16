@@ -11,6 +11,6 @@ Desde que fue creada por Pierre Koller, la firma intenta caracterizarse por la v
 
 Puede consultarse su [página web](https://www.kollerauktionen.ch/en/home.htm) 
 
-**Relacionada con el (1) retrato:**
+**Relacionada con los (2) retratos:**
 
-[[PIII0663]] 
+[[Pad030]] | [[PIII0663]] 
