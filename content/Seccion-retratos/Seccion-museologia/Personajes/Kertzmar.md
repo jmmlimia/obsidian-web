@@ -11,6 +11,7 @@ En 1930, adquirió más de 200 retratos de la [[Graf|colección Graf II]], haci
 
 **Relacionado con el (1) retrato:** 
 
+[[PIII0663]] 
 
 **Bibliografía** 
 

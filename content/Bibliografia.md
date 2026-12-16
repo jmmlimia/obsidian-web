@@ -87,6 +87,8 @@ Biro, Y. (2015). African arts between curios, antiquities, and avant-  garde at
 
 Bonnassie, P. (1983). *Vocabulario básico de la historia medieval*. Crítica. ^596238
 
+Borg, B. E. (1996). *Mumienporträts: Chronologie und Kultureller Kontext*. Verlag Phillip von Zabern. ^2a065a
+
 Borg, B. E. (1998). *«Der zierlichste Anblick der Welt»: Agyptische Porträtmumien*. Philipp von Zabern.  ^4bead9
 
 Boschung, D. (1993). Die Bildnistypen der iulisch-claudischen Kaiserfamilie: Ein Kritischer Forschungsbericht. *Journal of Roman Archaeology*, *6*, 39-79. ^331e5e
@@ -292,6 +294,8 @@ Jobey, L. (2001, junio 20). David Sylverter. *Guardian*. ^0b77ec
 Jørgensen, M. (2001). *Catalogue Egypt III*. Ny Carlsberg Glyptotek.
 
 Kirby, D. P., Svoboda, M., Mazurek, J., Spaabæk, L. R., & Southon, J. (2023). Characterization of an unusual coating on funerary portraits from Roman Egypt circa 100-300AD. *Heritage Science*, *11*(1).
+
+Koller Auktionen. (2026). *Mummy Portrait of a Girl*. ^36dc60
 
 Königliche Museen zu Berlin. (1899). *Ausführliches Verzeichnis de ägyptischen Altertümer und Gipsabgüsse* (2a ed. rev.). W. Spemann. ^e92581
 
