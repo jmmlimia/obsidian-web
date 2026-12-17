@@ -9,4 +9,4 @@ En nuestro caso, entendemos que esta técnica, además de su probado interés ar
 
 **Bibliografía**
 
-[[Bibliografia#^bd3c3e|Calzada Echevarría, 2003]], *s.v.* 'Contraposición'.
+[Calzada Echevarría, 2003, *s.v.* Contraposición](Bibliografia.md#^bd3c3e)

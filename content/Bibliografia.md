@@ -299,6 +299,8 @@ Koller Auktionen. (2026). _About Us—Koller Auntions_ [Web corporativa]. Koller
 
 Koller Auktionen. (2026). *Mummy Portrait of a Girl*. ^36dc60
 
+Koller Auktionen. (2026). _Mummy Portrait of a Lady_. ^5349df
+
 Königliche Museen zu Berlin. (1899). *Ausführliches Verzeichnis de ägyptischen Altertümer und Gipsabgüsse* (2a ed. rev.). W. Spemann. ^e92581
 
 Kroustallis, S. K. (2008). *Diccionario de Materias y Técnicas (I. Materias)*. Ministerio de Cultura. ^e92539

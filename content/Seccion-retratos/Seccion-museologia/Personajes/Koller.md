@@ -13,4 +13,8 @@ Puede consultarse su [página web](https://www.kollerauktionen.ch/en/home.htm)
 
 **Relacionada con los (2) retratos:**
 
-[[Pad030]] | [[PIII0663]] 
+[[Pad801]] | [[PIII0663]] 
+
+**Bibliografía** 
+
+[[Bibliografia#^6fabf4|Koller Auktionen, 2026]]

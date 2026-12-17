@@ -112,6 +112,7 @@ async function iniciarBusquedaAvanzada() {
     ["De pino", "Madera de pino"],
     ["De roble", "Madera de roble"],
     ["De sauce", "Madera de sauce"],
+	["De tamarisco", "Madera de tamarisco"],
     ["De tilo", "Madera de tilo"],
     ["Papiro", "Papiro"],
   ])
