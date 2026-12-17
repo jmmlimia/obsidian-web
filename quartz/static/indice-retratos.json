@@ -1136,5 +1136,30 @@
     "pendientes": "No",
     "collares": "No",
     "agrupaciones": []
+  },
+  {
+    "id": "PIV0915",
+    "url": "/seccion-retratos/piv0915",
+    "localizacion": "Los Angeles County Museum of Art",
+    "numero_catalogo": "M.71.73.62",
+    "ciudad": "Los Ángeles, California (CA)",
+    "pais": "EE. UU.",
+    "en_momia": "No",
+    "legible": "Sí",
+    "tecnica": "Témpera",
+    "soporte": "De tamarisco",
+    "corte_forma": "Recto",
+    "alto": 30.48,
+    "ancho": 15.24,
+    "procedencia_original": "Dudosa",
+    "genero": "Masculino",
+    "orientacion_cuerpo": "Frontal",
+    "pelo": null,
+    "barba": "Sí",
+    "bigote": "Sí",
+    "corona": "No",
+    "pendientes": "No",
+    "collares": "No",
+    "agrupaciones": []
   }
 ]

@@ -13,11 +13,11 @@ Algo menos de 100 de estos retratos (que ahora se conocen como colección Graf I
 
 Un segundo grupo de retratos (conocido como colección Graf II) que comprende al menos 228 paneles permaneció embalado y oculto durante cuatro décadas. En 1930 fueron adquiridos por el marchante de arte vienés [[Kertzmar|Bruno Kertzmar]], quien los hizo numerar y fotografiar, marcándolos en el reverso con una etiqueta de papel apaisada y cortada irregularmente que contenía dos números (el del retrato en esa serie y el del negativo de la fotografía).
 
-**Relacionado con los (4) retratos:** 
+**Relacionado con los (5) retratos:** 
 
 Colección Graf I = [[Pad005]] | [[PII0299]] 
 
-Colección Graf II = [[PII0461]] | [[PIII0663]] 
+Colección Graf II = [[PII0461]] | [[PIII0663]] | [[PIV0915]]
 
 **Bibliografía** 
 
