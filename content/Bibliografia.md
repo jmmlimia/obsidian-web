@@ -151,6 +151,8 @@ Corcoran, L. H., & Svoboda, M. (2010). *Herakleides: A portrait mummy from roman
 
 Cortea, I. M., Ghervase, L., Ratoiu, L., Țentea, O., & Dinu, M. (2024). New Insights into the Materials and Painting Techniques of Ancient Wall Paintings from the Roman Province of Dacia: A Minimally Invasive Multi-Method Approach. *Heritage*, *7*(9), 5.268-5.294. ^ec8cf7
 
+Cortopassi, R. (2008). Portraits peint sur bois. En M.-F. Aubert, R. Cortopassi, G. Nachtergael, M. V. Asensi Amorós, P. Détienne, S. Pagès-Camagna, & A.-S. Le Hô (Eds.), *Portraits funéraires de l’Égypte romaine: Cartonnages, linceuls et bois* (Vol. 2, pp. 229-312). Musée du Louvre. ^3d701e
+
 Cosmacini, P., & Piazentini, P. (2011). Egyptian Mummies and Radiology: A Closer Link. *Yearbook of Mummy Studies*, *1*, 37-44. ^7a7281
 
 Cox, S. L. (2015). A Critical Look at Mummy CT Scanning. *The Anatomical Record*, *298*(6), 1099-1110. ^959ed8
@@ -253,7 +255,7 @@ Goette, H. R. (1989). Römische Kinderbildnisse mit Jugend-Locken. *Sonderdruck 
 
 González Gil, E., & Gonzálvez, L. M. (2003). La «Dama de Kemet»: Conservar el cuerpo para la eternidad. En N. Castro i Jiménez (Ed.), *La momia de oro: El retorno a la vida* (pp. 63-68). Fundació Arqueològica Clos. ^5887ba
 
-Graf, T. (1889). *Catalogue of Theodor Graf’s gallery of antique portraits from the Hellenistic times*. Otto v. Holten.
+Graf, T. (1889). *Catalogue of Theodor Graf’s Gallery of Antique Portraits from the Hellenistic Times*. Otto v. Holten. ^c21711
 
 Grand-Clément, A. (2016). Du blanc, du noir et de la bigarrure: Le jeu des couleurs dans les représentations d’isiaques. En V. Gasparini & R. Veymiers (Eds.), *Individuals and Materials in the Greco-Roman Cults of Isis: Agents, Images, and Practices* (pp. 340-365). Brill.
 

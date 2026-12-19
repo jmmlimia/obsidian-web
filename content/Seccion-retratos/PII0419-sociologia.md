@@ -3,9 +3,6 @@ title: PII0419 — Sociología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Sociología
 
 ### Datación 
@@ -19,9 +16,7 @@ Antinoópolis <a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel
 ### Personaje
 Crispina (Krispina). Nombre propio escrito sobre el bajo vientre en una *tabula ansata*, junto a una breve inscripción: Ευψυχι Κρισπινα / (ετων) με = Eypsychi Krispina / (eton) me = Adiós Crispina / 45 años (Nachtergael, 2008, p. 64).
 
-
 ### Comentarios sociológicos
 Este retrato pertenece al grupo de momias con inscripción y, por supuesto, al de nombres conocidos.
 
 Para la palabra Eypsychi, v. [[PI0162]].
-%%

@@ -8,7 +8,7 @@ title: Pad006 — Museología
 ### Historia 
 Actualmente se encuentra en [The Museum of Fine Arts](https://www.mfah.org/) (Houston, Texas (TX), EE. UU.), cat. = 2009.16.
 
-Originalmente propiedad de [[Nahman|Maurice Nahman]], El Cairo, antes de 1948; tras su fallecimiento, propiedad de los herederos legítimos, Suiza, 1948-1953; [[Drouot|Hôtel Drouot]], París, febrero o junio de 1953; col. privada, Francia; [[Uzan|Joseph Uzan]], París, antes de 2009; comprado por el Fondo del Museo [[Brown|Alice Pratt Brown]] en 2009.
+En origen, propiedad de [[Nahman|Maurice Nahman]], El Cairo, antes de 1948; tras su fallecimiento, propiedad de los herederos legítimos, Suiza, 1948-1953; [[Drouot|Hôtel Drouot]], París, febrero o junio de 1953; col. privada, Francia; [[Uzan|Joseph Uzan]], París, antes de 2009; comprado por el Fondo del Museo [[Brown|Alice Pratt Brown]] en 2009.
 
 ### Conservación 
 I) En su actual [[Estado-de-conservacion|estado de conservación]], el conjunto del retrato se nos presenta como muy bueno (2).

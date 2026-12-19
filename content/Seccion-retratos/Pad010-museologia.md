@@ -10,7 +10,7 @@ Actualmente se encuentra en [Petrie Museum of Egyptian Archaeology](https://www
 
 Excavado en Hawara por [[Petrie|sir William Matthew Flinders Petrie]] la tarde del 23 de marzo de 1888 (Adams & Walker, 2007, p. 256; Quirke, 2007, p. 107; Roberts & Quirke, 2007, p. 96).
 
-Originalmente perteneciente a [[Haworth|Jesse Haworth]] en el reparto de los frutos de las excavaciones de esa temporada. Haworth los donó inicialmente al Victoria & Albert Museum (17 de julio de 1888), desde donde se transfirió al Museo Petrie en 2004.
+En origen, perteneciente a [[Haworth|Jesse Haworth]] en el reparto de los frutos de las excavaciones de esa temporada. Haworth los donó inicialmente al Victoria & Albert Museum (17 de julio de 1888), desde donde se transfirió al Museo Petrie en 2004.
 
 ### Conservación
 I) En su actual [[Estado-de-conservacion|estado de conservación]], el conjunto del retrato se nos presenta como mediocre (-0).

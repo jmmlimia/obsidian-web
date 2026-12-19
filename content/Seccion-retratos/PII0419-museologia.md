@@ -24,11 +24,11 @@ II)  Ha participado en las siguientes exposiciones:
 | 1997, 14MAR-20JUL | *Ancient Faces. Mummy Portraits from Roman Egypt* | Londres: British Museum |
 | 2000, 14FEB-08MAY | *Ancient Faces. Mummy Portraits from Roman Egypt* | New York: Metropolitan Museum of Art |
 
-III) Otro número de cat. = MG 77 (Aubert 2008: 201). Fotografías, dibujo y estudio completo en Aubert 2008: 201-205.
+III) Otro número de cat. = MG 77 (Aubert, 2008, p. 201). Fotografías, dibujo y estudio completo en Aubert, 2008, pp. 201-205.
 
 ### Fotografías
 <u>Reproducidas</u> = Propiedad de [Musée du Louvre](https://www.louvre.fr) de París. [[Permisos-de-fotografias|Permisos de fotografías]], Etalab Licence Ouverte.
 
-<u>Parlasca</u> = P2: lám. 104, núm. 1 (b/n).
+<u>Parlasca</u> = Parlasca, 1977, lám. 104, núm. 1 (b/n).
 
 <u>Recientes de calidad</u> = Aubert, 2008, p. 202.

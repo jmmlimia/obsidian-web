@@ -19,7 +19,7 @@ Fue elegido miembro de la Royal Society.
 
 **Relacionado con el (1) retrato:** 
 
- 
+[[PI0220]] 
 
 **Bibliografía** 
 

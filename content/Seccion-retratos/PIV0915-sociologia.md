@@ -6,7 +6,7 @@ title: PIV0915 - Sociología
 # Sociología
 
 ### Datación 
-Parlasca & Frenz (2003, p. 44) lo sitúan en torno al año 300, igual que MR (finales del siglo III o inicios del siglo IV). [[Dinastias-romanas|Época constantiniana]].
+Parlasca & Frenz (2003, p. 94) lo sitúan en torno al año 300, igual que MR (finales del siglo III o inicios del siglo IV). [[Dinastias-romanas|Época constantiniana]].
 
 ### Procedencia 
 ([[Sobre-procedencias|Sobre procedencias]])
