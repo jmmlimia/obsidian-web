@@ -11,4 +11,4 @@ Parlasca & Frenz (2003, p. 94) lo sitúan en torno al año 300, igual que MR (fi
 ### Procedencia 
 ([[Sobre-procedencias|Sobre procedencias]])
 
-Dudosa. Se dice de [[er-Rubayat]] (en realidad el cementerio de Filadelfia) por haber pertenecido a las cols. [[Graf]], pero no hay ninguna certeza, en absoluto, de que todos los retratos comprados por el comerciante vienés fueran de ese yacimiento.
+Dudosa. Se dice de [[er-Rubayat]] (<a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel="noopener noreferrer">mapa</a>), en realidad el cementerio de Filadelfia, por haber pertenecido a las cols. [[Graf]], pero no hay ninguna certeza, en absoluto, de que todos los retratos comprados por el comerciante vienés fueran de ese yacimiento.

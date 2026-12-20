@@ -11,5 +11,5 @@ Para Adams & Walker (2007, p. 240) de la segunda mitad del siglo I, que coincidi
 ### Procedencia 
 ([[Sobre-procedencias|Sobre procedencias]])
 
-Hawara <a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel="noopener noreferrer">(v. en mapa)</a>, excavado por W.  M.  F. Petri en 1888.
+Hawara (<a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel="noopener noreferrer">mapa</a>), excavado por W.  M.  F. Petrie el 2-3 de abril de 1888.
 

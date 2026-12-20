@@ -8,7 +8,7 @@ title: PII0414 - Museología
 ### Historia 
 Actualmente se encuentra en [Museum of Fine Arts](https://www.mfa.org/) (Boston, Massachusetts (MA), EE. UU.), cat. = 93.1450.
 
-En origen, propiedad de [[Graf|Otto Theodor Graf]] en lo que se ha venido a denominar colección Graf I. Aparece en el *Catalogue* (1889; pp. 28-29) con el núm. 71 (Borg, 1996, p. 238). El número de inventario señala que el retrato fue adquirido por el mueso en 1893 (Parlasca, 1977, p. 71); aunque Dunham (1958, p. 19), habla de un solo retrato adquirido en 1893.
+En origen, propiedad de [[Graf|Otto Theodor Graf]] en lo que se ha venido a denominar colección Graf I. Aparece en el *Catalogue* (1889; pp. 28-29) con el núm. 71 (Borg, 1996, p. 238). El número de inventario señala que el retrato fue adquirido por el museo en 1893 (Parlasca, 1977, p. 71); aunque Dunham (1958, p. 19), habla de un solo retrato adquirido en 1893.
 
 ### Comentarios museológicos 
 I) El MFA de Boston nació en 1870, aunque hasta 1876 no contó con un edificio propio. Desde entonces, con la única excepción de unos cuarenta años en mitad del siglo XX, no ha parado de moverse, renovarse y ampliarse, hasta que se ha convertido en un monstruo con más de 500 mil obras de arte (entre ellas 8 mil pinturas) y un millón de visitantes anuales.

@@ -217,6 +217,8 @@ Eudel, P. (1882). *L'Hotel Drouot et la curiosité en 1881*. G.Charpentier. ^fab
 
 Filer, J. M. (1998). Revealing the face of Artemidorus. *Minerva*, *9*(4), 21-24. ^f993f3
 
+Filer, J. M. (1999). Ein Blick auf die Menschen hinter den Porträts. En K. Parlasca & H. Seemann (Eds.), _Augenblicke: Mumienporträts und ägyptische Grabkunst aus römischer Zeit_ (pp. 79-86). Klinkhardt & Biermann. ^5edfa7
+
 Filer, J. (2012). Artemidorus: An ancient murder mystery? *Joyce Filler Egiptologist*. ^26d311
 
 Finch, J. (2016). *The Art Criticism of David Sylvester* [Tesis doctoral]. University of Kent. ^4f20d5
@@ -329,6 +331,8 @@ Lynnerup, N., & Rühli, F. (2015). Short Review: The Use of Conventional X‐ray
 
 Lynnerup, N., & Skaarup, B. (2008). Faces from the past: The reconstruction of human physical appearance. En N. Marchetti & I. Thuesen (Eds.), *Archaia: Case Studies on Research Planing, Characterisation, Conservation and Management of Archaeological Sites* (pp. 209-213). Archaeopress.
 
+Maartens, E. (2022). *Lost Fragments of Fayum: Contextualising the Mummy Portrait at Ditsong Museum* [Tesis de Master]. Stellenbosch University. ^85df4b
+
 Martínez Limia, J. M. (2026). *Pigmentos de Riotinto, momias y retratos de el-Fayum*. En prensa. ^e09eb6
 
 Marías, J. (1966). *Historia de la filosofía* (19a ed., amp.). Revista de Occidente. (Obra original publicada en 1941) ^70b4f2
@@ -412,6 +416,8 @@ Plaza Escudero, L. de la (Ed.). (2012). *Diccionario visual de términos arquite
 Plin. _HN_ = Plinio el Viejo. (1952). *Pliny. Natural History: Books 33-35* (H. Rackham, Ed.). Harvard University Press. (Obra original publicada en ca. 77 dC) ^c52628
 
 Plin. _HN_ 1972 = Plinio el Viejo. (1972). *Historia Natural de Gaio Plinio Secundo* (R. Fortea Pérez, Ed.) [Tesis doctoral, Universidad de Sevilla]. idUS. Depósito de Investigación de la Universidad de Sevilla. (Obra original publicada en ca. 77 dC).
+
+Plug, C. (2025). Klimke, Mr Josef (mining engineering). En *S2A3 Biographical Database of Southern African Science*. ^41e53f
 
 Potter, D. M. (with Maitland, M.). (2020). *Ancient Egyptian Collections in Scottish Museums*. National Museums Scotland. ^e70ddf
 
@@ -554,6 +560,8 @@ Vermeule, C. C. (1964). Greek and Roman Portraits in North American Collections 
 Virchow, R. (Ed.). (1892). Hr. H. Brugsch berichtet über seine neuesten Untersuchungen in Uterägypten und dem Fayum, insbesondere über das Labyrinth, den Möris-See und Porträt-Bilder aus Gräbern. En *Verhandlungen der Berliner Gesellschaft für Anthropologie, Ethnologie und Urgeschichte* (pp. 416-418). Asher. ^e04c3e
 
 Vitr. = Vitruvio. (2001). _Los Diez Libros de Archîtectura de M. Vitruvio Polión_ (Princeps en 1787,  J. Ortiz y Sanz, Ed.). Akal. (Obra original publicada en ca. 15 dC) ^42fb97
+
+Vogel, J. C., & Marais, M. (1971). Pretoria Radiocarbon Dates I. *Radiocarbon*, *13*(2), 378-394. ^b4b2f9
 
 Walker, S. E. C. (1997a). Ancient Faces: An exhibition of Mummy Portraiture at the British Museum. *Egyptian Archaeology*, *10*, 19-23.
 

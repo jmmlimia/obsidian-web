@@ -12,3 +12,5 @@ Inicialmente en una colección particular francesa, al parecer hasta 1982; en 19
 
 ### Fotografías
 <u>Reproducidas</u> = Permiso Public Domain. [[Permisos-de-fotografias|Permisos de fotografías]]. 
+
+<u>Recientes de calidad</u> = Pierre Bergé & associés, 2009, p. 99; Barakat Gallery, 2026.
