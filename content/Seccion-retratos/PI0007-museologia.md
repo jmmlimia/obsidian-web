@@ -21,6 +21,17 @@ II) Numeración de Petrie = FF (Picton *et al.*, 2007, p. 298; Roberts, 2007, p.
 
 La donación al Museo por parte de Kennard se registró con el número de acceso 1888.0806.7 (MR).
 
+III) Ha participado en las siguientes exposiciones:
+| Fechas                 | Exposición                                 | Lugar |
+| :--------------------: | ------------------------------------------ | ----- |
+| 1997, 14MAR-20JUL | *Ancient Faces: Mummy Portraits from Roman Egypt* | Londres: British Museum |
+| 1997-1998, 22OCT-30ABR | *Ancient Faces* | Roma: Fondazione Memmo |
+| 1998-1999, 05OCT-04ENE | *Portraits de l'Egypte Romaine* | París: Musée du Louvre |
+| 2005-2008, 17ABR-30MAR | *Mummies: Death and Afterlife in Ancient Egypt* | Santa Ana (CA): The Bowers Museum |
+| 2021-2022, 09OCT-10ENE | *Mummies of Ancient Egypt: rediscovering six lives (Egyptian Mummies 2)* | Tokyo: Museum of Science and Nature |
+| 2022, 05FEB-08MAY | *Mummies of Ancient Egypt: rediscovering six lives (Egyptian Mummies 2)* | Kobe: City Museum |
+| 2022, 14JUL-26OCT | *Mummies of Ancient Egypt: rediscovering six lives (Egyptian Mummies 2)* | Madrid: CaixaForum |
+
 ### Fotografías 
 <u>Reproducidas</u> = Propiedad de [British Museum](https://www.britishmuseum.org/) de Londres. [[Permisos-de-fotografias|Permisos de fotografías]], CC BY-NC-SA 4.0.
 

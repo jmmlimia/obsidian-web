@@ -3,4 +3,10 @@ title: PI0150 - Retratística
 ---
 
 
-Contenido en edición, no disponible en este momento.
+### Técnica, materiales y procedimientos
+**I) Técnica.** 
+
+a) Encáustica (cera como aglutinante) sobre madera de higuera (*Ficus sycomorus*) de 32,5 x 15,4 cm (Parlasca, 1969, p. 68).
+De momento, sin datos al respecto.
+
+b) La encáustica ([[encaustica|v. artículo]]) es una técnica pictórica que utiliza la cera fundida como aglutinante de los pigmentos. A veces se añaden pequeñas cantidades de resinas naturales, para conferir mayor dureza, o aceites, para facilitar su manipulación. Debe aplicarse en caliente con pincel o espátula y, al enfriarse, se endurece y queda fundida sobre la superficie.

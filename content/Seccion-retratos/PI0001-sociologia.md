@@ -13,7 +13,7 @@ Erman (1893, p. 2) y Donner (1893, p. 3), quizás los dos primeros en ofrecer un
 
 Pijoán (1965, p. 559), lo sitúa, citando a un tal Bissing (del que nada sabemos), en época de Augusto.
 
-Según Parlasca (1969, p. 25), por el realismo del retrato y el arreglo del pelo, en la primera mitad del siglo I; más concretamente (1999, p.62), hacia los años 20-25.
+Según Parlasca (1969, p. 25), por el realismo del retrato y el arreglo del pelo, en la primera mitad del siglo I; más concretamente (1999, p. 62), hacia los años 20-25.
 
 Doxiadis (2000, p. 200), por su parte, lo considera del reinado de Trajano, «c. 98-117».
 

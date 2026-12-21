@@ -333,9 +333,11 @@ Lynnerup, N., & Skaarup, B. (2008). Faces from the past: The reconstruction of h
 
 Maartens, E. (2022). *Lost Fragments of Fayum: Contextualising the Mummy Portrait at Ditsong Museum* [Tesis de Master]. Stellenbosch University. ^85df4b
 
+Marías, J. (1966). *Historia de la filosofía* (19a ed., amp.). Revista de Occidente. (Obra original publicada en 1941) ^70b4f2
+
 Martínez Limia, J. M. (2026). *Pigmentos de Riotinto, momias y retratos de el-Fayum*. En prensa. ^e09eb6
 
-Marías, J. (1966). *Historia de la filosofía* (19a ed., amp.). Revista de Occidente. (Obra original publicada en 1941) ^70b4f2
+Masiteng, I. N. (2019). *A bone to pick: Curation vs Repatriation—Understanding the contestation of human remains in South African museums (at Ditsong National Museum of Cultural History)* [Tesis doctoral]. University of Pretoria. ^223e69
 
 Matḥaf al-Uqṣur lil-Fann al-Miṣrī al-Qadīm. (1978). *The Luxor Museum of Ancient Egyptian Art: Guidebook*. Egyptian Antiquities Organization.
 
@@ -536,6 +538,8 @@ The New York Historical. (2011, septiembre 19). Egypt on Broadway. *From the Sta
 The Packard Humanities Institute. (2023). *Fayoum 1:59*. Searchable Greek Inscriptions. ^b7a83c
 
 The Silber Art Gallery. (2021). *Rediscovering Goucher’s Lost Museum*. Goucher College. ^3bbb67
+
+Thompson, D. L. (1982). *Mummy Portraits in The J. Paul Getty Museum*. J. Paul Getty Trust. ^f89e19
 
 Thphr. *Lap.* = Teofrasto. (1956). *Theophrastus. On Stones* (E. R. Caley & J. F. C. Richards, Eds.). The Ohio State University. (Obra original publicada en siglo IV aC)
 

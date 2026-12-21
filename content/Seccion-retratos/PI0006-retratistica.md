@@ -3,9 +3,6 @@ title: PI0006 — Retratística
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Retratística
 
 ### Técnica, materiales y procedimientos
@@ -13,12 +10,4 @@ Contenido en edición, no disponible en este momento.
 
 a) Témpera sobre lino de 29 x 34 cm (Parlasca, 1969, p. 27), en una momia de 75 cm.
 
-b) La témpera, o el temple, 
-
-**II) Materiales.**
-
-<u>a) Imprimación</u>. El soporte no fue aparejado (Donner, 1893, p. 2).
-
-**III) Procedimientos.**
-Al igual que en los retratos de los dos niños (PI0005 y PI0006), la pintura se aplica en amplias áreas de color plano, pero se evita cualquier monotonía en este trabajo a gran escala mediante el uso sobre el color plano de trazos paralelos lineales muy juntos (una técnica habitual en la pintura al temple, ya que ésta se seca demasiado rápido para permitir una mezcla), lo que crea mayor sugerencia de volumen y detalle de la superficie (Dioxiadis, 2000, pp. 64 y 200).
-%%
+b) La témpera ([[tempera|v. artículo]]), o el temple, sustantivos que consideraremos sinónimos, es una técnica pictórica que emplea una emulsión de componentes grasos y acuosos, esto es, el pigmento se disuelve en agua y se le añade un aglutinante graso como, por ejemplo, las colas animales, las gomas vegetales o el huevo. Las características esenciales que de ella nos interesan pueden resumirse así: se seca demasiado rápido para poder mezclar colores; no puede ser aplicada en capas gruesas, sino, al contrario, debe hacerse en capas finas, semi-opacas o transparentes; rara vez tiene la profundidad de color que puede alcanzar la encáustica; produce un acabado fino y mate; y sus colores no cambian a lo largo del tiempo.

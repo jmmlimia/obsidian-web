@@ -10,6 +10,8 @@ Actualmente se encuentra en The Egyptian Museum (El Cairo, Egipto), cat. = CG332
 
 Excavado en Hawara por [[Petrie|sir William Matthew Flinders Petrie]] el 07 de marzo de 1888. (Quirke, 2007, p. 107; Roberts & Quirke, 2007, p. 94).
 
+Este fue uno de los 12 retratos que Petrie dejó en El Cairo tras sus excavaciones de 1888.
+
 ### Comentarios museológicos 
 I) El estudio en su propio país de cualquier antigüedad egipcia topa con dos grandes inconvenientes: la enorme dificultad para acceder a la información (acrecentada hasta el infinito si es a través de internet); y la gran remodelación que en los últimos años está aconteciendo con la apertura de nuevos museos y la reubicación de colecciones.
 
