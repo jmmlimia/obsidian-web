@@ -175,6 +175,8 @@ Del Barrio Sanz, E., García Arribas, I., Moure Casas, A. M., Hernández Miguel,
 
 Donner von Richter, O. (1893). Bemerkungen. *Antiker Denkmäler*, *2*(2), 2-3. ^7db1c2
 
+Dopp, J. A. (2018). _Part of a Larger Whole: Recontextualizing the Charleston Mummy Portrait_ [Tesis doctoral]. The University of Georgia. ^8c3c86
+
 Dorotheum GmbH & Co KG. (2026). *Dorotheum—Since 1707* [Web corporativa]. Dorotheum. 
 
 Doxiadis, E. (2000). *The Mysterious Fayum Portraits: Faces from Ancient Egypt*. Thames & Hudson. (Obra original publicada en 1995) ^83dc98
