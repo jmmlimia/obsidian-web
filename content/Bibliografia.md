@@ -295,6 +295,8 @@ Hom. *Il.* = Homero. (1996). *Ilíada* (E. Crespor Güemes, Ed.). Gredos. (Obra 
 
 <span id="drouot2020"></span>*Hôtel Drouot*. (2020, mayo 6). Wikipedia. https://es.wikipedia.org/wiki/H%C3%B4tel_Drouot 
 
+Jasinski, L. E. (2026). *Archer Milton Huntington: Philanthropist, Author, and Art Collector*. Texas State Historical Association. ^6cd7c8
+
 Jobey, L. (2001, junio 20). David Sylverter. *Guardian*. ^0b77ec 
 
 Jørgensen, M. (2001). *Catalogue Egypt III*. Ny Carlsberg Glyptotek.

@@ -3,13 +3,10 @@ title: PI0194 — Sociología
 ---
 
 
-Contenido en edición, no disponible en este momento.
-
-%%
 # Sociología
 
 ### Datación 
-El retrato ha sido datado desde mediados del siglo I a mediados del siglo III, aunque las fechas más repetidas se sitúan entre [[Dinastias-romanas|época flavia y Antonino Pío]].
+El retrato ha sido datado desde mediados del siglo I a mediados del siglo III, aunque las fechas más repetidas se sitúan entre la [[Dinastias-romanas|dinastía Flavia y Antonino Pío]].
 
 Cecil Smith, en la primera datación que conocemos, lo considera “tardío”, lo que para Petrie quería decir entre el año 200 y el 250 (Smith, 1889, p. 45-46).
 
@@ -22,7 +19,7 @@ El estilo de la barba puede ser un signo de fecha temprana, quizás Flavio o de 
 ### Procedencia 
 ([[Sobre-procedencias|Sobre procedencias]])
 
-Hawara <a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel="noopener noreferrer">Ver en mapa</a>, por W.M.F. Petrie excavado en 1888.
+Hawara <a href="https://archmap.cultnat.org/Map.aspx" target="_blank" rel="noopener noreferrer">Ver en mapa</a>, excavado por W. M. F. Petrie el 25 de febrero de 1888.
 
 ### Personaje 
 Cecil Smith (1889, p.46) dudaba de adscribirlo a una nacionalidad romana o egipcia; hoy sabemos que estas consideraciones carecen, en su mayor parte, de sentido. 
@@ -31,4 +28,3 @@ En 2001 un grupo de neurólogos dirigidos por el profesor Otto Appenzeller (Depa
 
 ### Comentarios sociológicos
 Fue encontrado junto con el [[PI0052]].
-%%

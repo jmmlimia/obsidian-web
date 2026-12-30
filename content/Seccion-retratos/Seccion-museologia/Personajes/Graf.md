@@ -15,7 +15,7 @@ Un segundo grupo de retratos (conocido como colección Graf II) que comprende al
 
 **Relacionado con los (6) retratos:** 
 
-Colección Graf I = [[Pad005]] | [[PII0299]] | [[PII0414]]
+Colección Graf I = [[Pad005]] | [[PII0342]] | [[PII0414]]
 
 Colección Graf II = [[PII0461]] | [[PIII0663]] | [[PIV0915]]
 

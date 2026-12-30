@@ -8,6 +8,8 @@ title: PII0342 - Museología
 ### Historia
 Actualmente se encuentra en [Kunsthistorisches Museum](https://www.khm.at/) (Viena, Austria), cat. = X 296.
 
+En origen, propiedad de [[Graf|Otto Theodor Graf]] en lo que se ha venido a denominar colección Graf I. Aparece en el *Catalogue* (1889; pp. 28) con el núm. 69 (Borg, 1996, pp. 237-238). 
+
 ### Comentarios museológicos 
 I) El Museo de Historia del Arte de Viena no es solo uno de los mayores museos del mundo, no solo alberga obras que todos hemos visto en los libros de texto, no solo se alza majestuoso en la famosa Ringstrasse vienesa. El interior del edificio que lo alberga es un espectáculo en sí mismo: mezcla de un barroco imperial con cúpulas, escaleras y salones que demuestran pertenecer a la dinastía más poderosa de la historia europea. 
 
