@@ -16,6 +16,6 @@ I) El LACMA es el museo de arte más grande del oeste de Estados Unidos; cuenta 
 La pequeña colección egipcia, algo inferior a las 100 piezas, es, sobre todo, de etiquetas de momia y [[ushebtys]], pero posee un sarcófago, varias máscaras de momia y nuestro retrato de el-Fayum.
 
 ### Fotografías 
-<u>Reproducidas</u> = Propiedad de [Los Angeles County Museum of Art](https://www.lacma.org/) de Los Ángeles. [[Permisos-de-fotografias|Permisos de fotografías]], public domain.
+<u>Reproducidas</u> = Propiedad de [Los Angeles County Museum of Art](https://www.lacma.org/) de Los Ángeles (CA). [[Permisos-de-fotografias|Permisos de fotografías]], public domain.
 
 <u>Parlasca</u> = Parlasca & Frenz, 2003, lám. 192, núm. 2 (b/n).

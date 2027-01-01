@@ -18,7 +18,7 @@ En el contexto de colecciones que, sobre todo, intentan valorizar el más amplio
 II) El núm. cat. = 32.98.46 o 1932.98, indica que el retrato fue anotado como propiedad del museo en 1932.
 
 ### Fotografías 
-<u>Reproducidas</u> = Propiedad de [British Museum](https://www.britishmuseum.org/) de Londres. (AR = Autorización Requerida).
+<u>Reproducidas</u> = Propiedad de [Charleston Museum](https://www.charlestonmuseum.org/) de Charleston (SC). (AR = Autorización Requerida).
 
 <u>Parlasca</u> = Parlasca, 1977, lám. 67, núm. 5 (b/n).
 

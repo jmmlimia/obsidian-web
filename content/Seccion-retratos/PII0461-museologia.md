@@ -21,7 +21,7 @@ II) Ha participado en las siguientes exposiciones:
 | 2013-2014, 27SEP-05ENE | *Nice. Luc Tuymans* | Houston: The Menil Collection |
 
 ### Fotografías 
-<u>Reproducidas</u> = Propiedad de [The Menil Collection](https://www.menil.org/) de Houston. [[Permisos-de-fotografias|Permisos de fotografías]], public domain.
+<u>Reproducidas</u> = Propiedad de [The Menil Collection](https://www.menil.org/) de Houston (TX). [[Permisos-de-fotografias|Permisos de fotografías]], public domain.
 
 <u>Parlasca</u> = Parlasca, 1977, lám. 112, núm. 3 (b/n).
 

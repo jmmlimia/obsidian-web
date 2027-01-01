@@ -159,6 +159,8 @@ Cox, S. L. (2015). A Critical Look at Mummy CT Scanning. *The Anatomical Record*
 
 Croom, A. T. (2012). *Roman Clothing and Fashion*. Tempus. ^8a0405
 
+D. Barrett Tanner. (1932). Four Fayum Portraits in the Fogg Art Museum. *Bulletin of the Fogg Art Museum*, *2*(1), 4-9. ^55f44d
+
 Dahms, J., Flossmann-Schütze, M., & Schütze, A. (2023). Forschung Im Smäk. Der Workshop «Coffins In 3D» Die Sargbestände Des Smäk Und Ihre Digitalisirrung. *Maat*, *29*, 2-17.
 
 Danny, D. D. (2006.). *Harry De Forest Smith Residence, Old Brunswick Road*. Edwin Arlington Robinson.  ^540d0c
@@ -233,6 +235,8 @@ Fischer, T. (1935). *Grosse Auktion in Zürich*. Galerie Fischer. ^8519c4
 
 Forbes-Robertson, J. (1889). Graeco-Roman Portraiture in Egypt. A Recovered Portraiture in the History of Painting. *The Magazine of Art*, 177-180. ^7ee6d6
 
+Fotiadi, E. (2019). Alexander Iolas, the Collectors John and Dominique de Menil, and the Promotion of Surrealism in the United States. En J. Drost, F. Flahutez, A. Helmreich, & M. Schieder (Eds.), *Networking Surrealism in the USA: Agents, Artists, and the Market* (pp. 119-134). arthistoricum.net. ^bd557d
+
 Fournier, F., Viguerie, L. de, Balme, S., Janot, J.-M., Walter, P., & Jaber, M. (2016). Physico-chemical characterization of lake pigments based on montmorillonite and carminic acid. *Applied Clay Science*, *130*, 12-17. ^c13a99
 
 Gagetti, E. (2014). Trasparente belleza, oscure identità. Un ritratto rilavorato di dama in cristallo di roca. *Antichità Altoadriatiche*, *78*, 367-386. ^7d63b2
@@ -280,6 +284,8 @@ Halm-Tisserant, M. (2013). Floridi vs austeri au livre XXXV de l’Histoire natu
 Handoussa, T. (1981). Le collier ousekh. *Studien zur Altägyptischen Kultur*, _9_, 143-150. ^36457f
 
 <span id="harvard2022"></span>Harvard Art Museums. (2022). *Funerary Portraits from Roman Egypt: Facing Forward*. ^4c3686
+
+Hayes, W. C. (1931). *Selective catalogue of Egyptian antiquities from the collection of Sayed Pasha Khashaba, Assiut, Upper Egypt*. Manuscrito a máquina. ^059abc
 
 <span id="heinz2025"></span>*Heinz Herzer*. (2025, julio 19). Wikipedia. [https://de.wikipedia.org/wiki/Heinz_Herzer](https://de.wikipedia.org/wiki/Heinz_Herzer) ^095654
 
@@ -492,6 +498,8 @@ Sotheby’s New York. (2007). *An Encaustic Mummy Portrait of a Man, Antonine , 
 Sotheby’s New York. (2010). *An Egyptian Encaustic on Wood Mummy Portrait of a Man, Roman Period, 2nd Quarter of the 3rd century A.D.* 
 
 Sotheby’s New York. (2026). *Mummy Portrait of a Man, Roman Egypt, Flavian Period, circa late 1st century A.D*. ^002dcb
+
+Sotheby’s Paris. (2022). *Collection André Mourgues, Alexandre Iolas et ses artistes*. ^2eb1b3
 
 Speidel, M. A. (2013). Idios Logos, Gnomon of the. En R. S. Bagnall, K. Brodersen, C. B. Champion, A. Erskine, & S. R. Huebner (Eds.), *The Encyclopedia of Ancient History*. Wiley-Blackwell. ^0e52a4
 
